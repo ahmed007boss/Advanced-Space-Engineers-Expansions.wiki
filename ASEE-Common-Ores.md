@@ -1,31 +1,54 @@
 # Common Ores
 
-ASEE² adds **11 new Common-tier ores** to expand early-game resource diversity, support foundational industry, and encourage surface exploration. These ores are found on **nearly all planets and moons across all sectors**, making them reliably accessible from the start of any playthrough.
+ASEE² expands early-game resource diversity by introducing **10 new Common-tier ores**, while retaining all vanilla Common ores. Together, they form the foundation of a deeper industrial, environmental, and research progression system.
 
-All listed ores are **not present in vanilla *Space Engineers 2*** and are designed to fill gaps in basic material chains—particularly for construction, chemistry, power, and environmental systems.
+All Common ores are found on **nearly all planets and moons across all sectors**, ensuring reliable access from the start of any playthrough.
+
+
+---
+## 🔸 Vanilla Common Ores  
+*(Included for reference — all present in vanilla Space Engineers)*
+
+| Ore Name     | Symbol | Primary Use Case | Image |
+|--------------|--------|------------------|-------|
+| **Iron**     | Fe     | Structural blocks, machinery, tools | |
+| **Silicon**  | Si     | Electronics, solar panels, glass |  |
+| **Nickel**   | Ni     | Armor plating, batteries, alloys |  |
+| **Copper**   | Cu     | Wiring, electrical components |  |
+| **Cobalt**   | Co     | Drill bits, high-stress components |  |
+| **Lead**     | Pb     | Radiation shielding, ballast |  |
+| **Magnesium**| Mg     | Flares, lightweight frames |  |
+| **Gold**     | Au     | High-end circuits, connectors |  |
+| **Chromium** | Cr     | Hardened alloys, corrosion resistance |  |
+| **Silver**   | Ag     | Sensors, precision electronics |  |
+| **Titanium** | Ti     | High-strength frames, aerospace parts |  |
+| **Uranium**  | U      | Nuclear reactors, weapons |  |
+| **Platinum** | Pt     | Catalysts, energy efficiency |  |
+| **Ice**      | H₂O    | Oxygen production, hydration |  |
+
+
 
 ---
 
-## 🔹 New Common Ores
+## 🔹 ASEE² New Common Ores  
+*(these added by ASEE)*
 
-| Ore Name       | Symbol | Primary Use Case | Visual Description |
-|----------------|--------|------------------|--------------------|
-| **Bauxite**    | Ba     | Aluminum production, lightweight alloys | Rust-red to yellow-brown clay-like rock with a rough, porous surface. Often found in shallow crusts or eroded valleys. |
-| **Sulfur**     | S      | Propellants, acid synthesis, batteries | Bright yellow crystalline chunks, slightly crumbly. Emits faint yellow dust when mined. Common near volcanic or geothermal zones. |
-| **Graphite**   | C      | Lubricants, electrodes, early electronics | Dark gray to black, layered flakes resembling stacked charcoal. Smudges mining tools on contact. |
-| **Calcium**    | Ca     | Concrete variants, life support buffers | Chalky white rock, sometimes veined with pale blue. Soft and easy to drill. |
-| **Magnesium**  | Mg     | Flares, lightweight structural parts | Silvery-white metal that oxidizes quickly to dull gray. Found in sandy or desert crusts. |
-| **Phosphorus** | P      | Fertilizers, chemical reactors, lighting | Deep red or violet crystalline clusters. Stored in sealed containers due to high reactivity. |
-| **Potassium**  | K      | Batteries, agriculture systems | Silvery metal that tarnishes instantly to dull gray. Often embedded in salt-like sedimentary rock. |
-| **Manganese**  | Mn     | Steel alloys, corrosion resistance | Dark brown-black rock with subtle metallic flecks. Common in oceanic or swamp biomes. |
-| **Zinc**       | Zn     | Galvanization, battery anodes | Bluish-silver metal with a dull, matte finish. Frequently found alongside other base metal deposits. |
-| **Silica Sand**| SiS    | Glass, optics, solar cells, viewports | Fine, pale beige or white granular deposit. Shimmers faintly in direct light. Appears as surface sand or dunes. |
-| **Chromite**   | Cr     | Rust-resistant plating, early hardened parts | Dark metallic black ore with a subtle greenish tint. Dense and hard—requires reinforced drills. |
-
----
-
-> 💡 All Common ores are intentionally **non-glowing, non-animated, and visually grounded**—fitting *Space Engineers*’ industrial aesthetic while remaining distinguishable in the field.
+| Ore Name       | Symbol | Primary Use Case | Image |
+|----------------|--------|------------------|-------|
+| **Bauxite**    | Ba     | Primary source for aluminum production |  |
+| **Sulfur**     | S      | Propellants, acid synthesis, battery electrolytes |<img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/SulfurOre/SulfurOre_Icon.png?raw=true" alt="drawing" width="50"/> |
+| **Graphite**   | C      | Lubricants, electrodes, early circuitry |  |
+| **Calcium**    | Ca     | Concrete variants, life support buffering |  |
+| **Phosphorus** | P      | Fertilizers, chemical reactors, emergency lighting |  |
+| **Potassium**  | K      | Batteries, agriculture systems, oxygen regulation |  |
+| **Zinc**       | Zn     | Galvanization, corrosion-resistant plating |  |
+| **Silica Sand**| SiS    | Glass, optics, solar cells, viewport manufacturing |  |
+| **Tin**        | Sn     | Bronze alloys, solder, low-friction coatings | ` |
+| **Mercury**    | Hg     | Pressure sensors, catalysts, sealed switch systems *(appears as red cinnabar ore)* |  |
 
 ---
 
-> 🔄 *These resources are part of ASEE²’s four-tier rarity system. For full details, see: [What ASEE² Expands](https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/wiki/What-ASEE%C2%B2-Expands)*
+> 🔄 *All ores—vanilla and new—are categorized under ASEE²’s four-tier rarity system. Common ores (Tier 1) serve as the foundation for progression into Uncommon, Rare, and Exotic tiers.*  
+>  
+> For full details on resource progression and planetary systems, see:  
+> [**What ASEE² Expands**](https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/wiki/What-ASEE%C2%B2-Expands)
