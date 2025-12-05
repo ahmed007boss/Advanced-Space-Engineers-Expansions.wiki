@@ -1,4 +1,4 @@
-ASEE² introduces **10 new Rare-tier ores**, each found **only within a single sector**—never outside it. These ores are essential for advanced manufacturing, late-mid game research, and faction-specific technologies.
+ASEE² introduces **new Rare-tier ores**, each found **only within a single sector**—never outside it. These ores are essential for advanced manufacturing, late-mid game research, and faction-specific technologies.
 
 Rare ores appear on **multiple planets within their native sector**, encouraging systematic exploration and territorial control. Their scarcity makes them high-value assets in multiplayer, often driving trade, conflict, or alliance formation.
 
