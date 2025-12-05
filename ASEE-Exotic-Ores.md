@@ -1,4 +1,4 @@
-ASEE² introduces **10 new Exotic-tier ores**, each found on **only one unique planet** in the entire universe. These resources are the pinnacle of rarity and power—essential for endgame technologies, faction-exclusive modules, and planetary engineering breakthroughs.
+ASEE² introduces **new Exotic-tier ores**, each found on **only one unique planet** in the entire universe. These resources are the pinnacle of rarity and power—essential for endgame technologies, faction-exclusive modules, and planetary engineering breakthroughs.
 
 Exotic ores spawn exclusively in **Tier 5–6 environments**, where extreme hazards demand advanced survival gear, hardened grids, and coordinated effort. Their uniqueness makes them irreplaceable—controlling one grants strategic dominance in multiplayer.
 
