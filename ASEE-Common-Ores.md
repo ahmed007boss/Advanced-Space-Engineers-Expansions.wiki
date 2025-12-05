@@ -6,8 +6,8 @@ All Common ores are found on **most planets and moons across all sectors**, ensu
 
 # 🔸 Vanilla Common Ores  
 *(Included for reference — all present in vanilla Space Engineers)*  
-### World Generation Note  
-All vanilla ores will be redistributed through ASEE²’s tier-based world generation system. Their availability remains the same, but spawn logic will be modernized to fit the new progression model.
+
+> All vanilla ores will be redistributed through ASEE²’s tier-based world generation system. Their availability remains the same, but spawn logic will be modernized to fit the new progression model.
 
 | Icon | Ore Name     | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
 |------|--------------|--------|-----------------|------------|----------------|----------|
