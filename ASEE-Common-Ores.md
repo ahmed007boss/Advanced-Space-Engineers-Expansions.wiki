@@ -40,8 +40,9 @@ All Common ores are found on **nearly all planets and moons across all sectors**
 | **Phosphorus** | P      | Fertilizers, chemical reactors, emergency lighting |  |
 | **Potassium**  | K      | Batteries, agriculture systems, oxygen regulation |  |
 | **Zinc**       | Zn     | Galvanization, corrosion-resistant plating |  |
-| **Silica Sand**| SiS    | Glass, optics, solar cells, viewport manufacturing |  |
-| **Tin**        | Sn     | Bronze alloys, solder, low-friction coatings | ` |
+| **Tungsten**   | W      | Heavy armor, drill bits, high-temp components |  |
+| **Lithium**    | Li     | High-capacity batteries, power grid stabilization |  |
+| **Tin**        | Sn     | Bronze alloys, solder, low-friction coatings |  |
 | **Mercury**    | Hg     | Pressure sensors, catalysts, sealed switch systems *(appears as red cinnabar ore)* |  |
 
 ---
