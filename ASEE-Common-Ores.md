@@ -33,8 +33,8 @@ All vanilla ores will be redistributed through ASEE²’s tier-based world gener
 
 | Icon | Ore Name       | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
 |------|----------------|--------|-----------------|------------|----------------|----------|
-|      | **Bauxite**    | Ba     | Aluminum source | Reddish clay-like rock | Surface Only  | 0% |
-| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/SulfurOre/SulfurOre_Icon.png?raw=true" width="50"/> | **Sulfur**     | S      | Propellants, acids, batteries | Bright yellow crystal | Surface Only  | 10% |
+|  <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/BauxiteOre/BauxiteOre_Icon.png?raw=true" width="50"/>    | **Bauxite**    | Ba     | Aluminum source | Reddish clay-like rock | Surface Only  | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/SulfurOre/SulfurOre_Icon.png?raw=true" width="50"/> | **Sulfur**     | S      | Propellants, acids, batteries | Bright yellow crystal | Surface Only  | 10% |
 |      | **Graphite**   | C      | Lubricants, electrodes, circuitry | Dark flaky carbon layers | Surface Only | 0% |
 |      | **Calcium**    | Ca     | Concrete, life-support buffering | Pale white chalk rock | Surface Only | 0% |
 |      | **Phosphorus** | P      | Fertilizers, emergency lighting | White/grey powder, faint glow | Surface and Space| 0% |
