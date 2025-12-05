@@ -48,7 +48,7 @@ Uncommon ores are **not found on every world**. They appear in **multiple sector
 ---
 
 ## 🔸 Vanilla Uncommon Ores  
-*(Originally Common in vanilla, now reclassified as Uncommon in ASEE²)*
+*(reclassified as Uncommon in ASEE²)*
 
 These ores retain their original properties but are now **rarer in distribution**, appearing only in specific biomes or sectors to better fit mid-game progression.
 
@@ -59,8 +59,6 @@ These ores retain their original properties but are now **rarer in distribution*
 |      | **Chromium**   | Cr     | Hardened alloys, corrosion resistance | Shiny silvery ore | Surface and Space | 0% |
 |      | **Silver**     | Ag     | Sensors, precision electronics | Bright white metallic veins | Surface and Space | 0% |
 |      | **Titanium**   | Ti     | High-strength frames, aerospace parts | Pale silver matte metal | Surface and Space | 0% |
-|      | **Uranium**    | U      | Nuclear reactors, weapons | Dark green/black radioactive ore | Surface and Space | 0% |
-|      | **Platinum**   | Pt     | Catalysts, energy efficiency | Soft grey noble metal | Surface and Space | 0% |
 ---
 
 ## 🔹 ASEE² New Uncommon Ores  
@@ -90,6 +88,18 @@ ASEE² introduces **new Rare-tier ores**, each found **only within a single sect
 
 Rare ores appear on **multiple planets within their native sector**, encouraging systematic exploration and territorial control. Their scarcity makes them high-value assets in multiplayer, often driving trade, conflict, or alliance formation.
 
+---
+
+## 🔸 Vanilla Rare Ores  
+*(reclassified as Rare in ASEE²)*
+
+These ores retain their original properties but are now **rarer in distribution**, appearing only in specific biomes or sectors to better fit mid-game progression.
+
+| Icon | Ore Name       | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
+|------|----------------|--------|------------------|------------|----------------|----------|
+|      | **Uranium**    | U      | Nuclear reactors, weapons | Dark green/black radioactive ore | Surface and Space | 0% |
+|      | **Platinum**   | Pt     | Catalysts, energy efficiency | Soft grey noble metal | Surface and Space | 0% |
+---
 ---
 
 ## 🔹 ASEE² New Rare Ores  
