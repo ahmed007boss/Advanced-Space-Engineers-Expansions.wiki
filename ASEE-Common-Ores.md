@@ -1,53 +1,162 @@
 ASEE² expands early-game resource diversity by introducing **10 new Common-tier ores**, while retaining all vanilla Common ores. Together, they form the foundation of a deeper industrial, environmental, and research progression system.
 
-All Common ores are found on **nearly all planets and moons across all sectors**, ensuring reliable access from the start of any playthrough.
-
+All Common ores are found on **most planets and moons across all sectors**, ensuring reliable access early in any playthrough.
 
 ---
+
 # 🔸 Vanilla Common Ores  
-*(Included for reference — all present in vanilla Space Engineers)*
+*(Included for reference — all present in vanilla Space Engineers)*  
+**Note:** ASEE² modifies vanilla ore distribution to fit the new **tier-based world generation system**.
 
-| Ore Name     | Symbol | Primary Use Case | Image |
-|--------------|--------|------------------|-------|
-| **Iron**     | Fe     | Structural blocks, machinery, tools | |
-| **Silicon**  | Si     | Electronics, solar panels, glass |  |
-| **Nickel**   | Ni     | Armor plating, batteries, alloys |  |
-| **Copper**   | Cu     | Wiring, electrical components |  |
-| **Cobalt**   | Co     | Drill bits, high-stress components |  |
-| **Lead**     | Pb     | Radiation shielding, ballast |  |
-| **Magnesium**| Mg     | Flares, lightweight frames |  |
-| **Gold**     | Au     | High-end circuits, connectors |  |
-| **Chromium** | Cr     | Hardened alloys, corrosion resistance |  |
-| **Silver**   | Ag     | Sensors, precision electronics |  |
-| **Titanium** | Ti     | High-strength frames, aerospace parts |  |
-| **Uranium**  | U      | Nuclear reactors, weapons |  |
-| **Platinum** | Pt     | Catalysts, energy efficiency |  |
-| **Ice**      | H₂O    | Oxygen production, hydration |  |
-
-
+| Ore Name     | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
+|--------------|--------|------------------|------------|----------------|-----------|
+| **Iron**     | Fe     | Structural blocks, machinery, tools | Dark metallic, rusty veins | Both | 0% |
+| **Silicon**  | Si     | Electronics, solar panels, glass | Glossy black shards | Both | 0% |
+| **Nickel**   | Ni     | Armor plating, batteries, alloys | Green-tinted metallic ore | Both | 0% |
+| **Copper**   | Cu     | Wiring, electrical components | Orange-brown metal veins | Both | 0% |
+| **Cobalt**   | Co     | Drill bits, high-stress components | Deep blue metal | Both | 0% |
+| **Lead**     | Pb     | Radiation shielding, ballast | Dull grey, dense ore | Both | 0% |
+| **Magnesium**| Mg     | Flares, lightweight frames | Light grey powdery ore | Both | 0% |
+| **Gold**     | Au     | High-end circuits, connectors | Bright yellow metal | Space | 0% |
+| **Chromium** | Cr     | Hardened alloys, corrosion resistance | Shiny silvery ore | Both | 0% |
+| **Silver**   | Ag     | Sensors, precision electronics | Bright white metallic veins | Space | 0% |
+| **Titanium** | Ti     | High-strength frames, aerospace parts | Pale silver matte metal | Both | 0% |
+| **Uranium**  | U      | Nuclear reactors, weapons | Dark green/black radioactive ore | Space | 0% |
+| **Platinum** | Pt     | Catalysts, energy efficiency | Soft grey noble metal | Space | 0% |
+| **Ice**      | H₂O    | Oxygen production, hydration | White or blue-tinted crystals | Surface | 0% |
 
 ---
 
 # 🔹 ASEE² New Common Ores  
-*(these added by ASEE)*
+*(Added by ASEE²)*
 
-| Ore Name       | Symbol | Primary Use Case | Image |
-|----------------|--------|------------------|-------|
-| **Bauxite**    | Ba     | Primary source for aluminum production |  |
-| **Sulfur**     | S      | Propellants, acid synthesis, battery electrolytes |<img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/SulfurOre/SulfurOre_Icon.png?raw=true" alt="drawing" width="50"/> |
-| **Graphite**   | C      | Lubricants, electrodes, early circuitry |  |
-| **Calcium**    | Ca     | Concrete variants, life support buffering |  |
-| **Phosphorus** | P      | Fertilizers, chemical reactors, emergency lighting |  |
-| **Potassium**  | K      | Batteries, agriculture systems, oxygen regulation |  |
-| **Zinc**       | Zn     | Galvanization, corrosion-resistant plating |  |
-| **Tungsten**   | W      | Heavy armor, drill bits, high-temp components |  |
-| **Lithium**    | Li     | High-capacity batteries, power grid stabilization |  |
-| **Tin**        | Sn     | Bronze alloys, solder, low-friction coatings |  |
-| **Mercury**    | Hg     | Pressure sensors, catalysts, sealed switch systems *(appears as red cinnabar ore)* |  |
+| Ore Name       | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
+|----------------|--------|------------------|------------|----------------|-----------|
+| **Bauxite**    | Ba     | Aluminum source | Reddish clay-like rock | Surface | 0% |
+| **Sulfur**     | S      | Propellants, acids, batteries | Bright yellow crystal | Surface | 5% |
+| **Graphite**   | C      | Lubricants, electrodes, circuitry | Dark flaky carbon layers | Both | 0% |
+| **Calcium**    | Ca     | Concrete, life-support buffering | Pale white chalk rock | Surface | 0% |
+| **Phosphorus** | P      | Fertilizers, emergency lighting | White/grey powder, faint glow | Surface | 0% |
+| **Potassium**  | K      | Batteries, agriculture | Light grey mineral salt | Surface | 0% |
+| **Zinc**       | Zn     | Galvanization, corrosion plating | Blueish-white metal | Both | 0% |
+| **Tungsten**   | W      | Heavy armor, drill bits, high-temp parts | Dense dark metal | Space | 0% |
+| **Lithium**    | Li     | High-capacity batteries | Pale silver soft metal | Surface | 0% |
+| **Tin**        | Sn     | Bronze, solder | Soft white-silver metal | Both | 0% |
+| **Mercury**    | Hg     | Sensors, catalysts *(as cinnabar)* | Red crystalline cinnabar ore | Surface | 0% |
 
 ---
 
-> 🔄 *All ores—vanilla and new—are categorized under ASEE²’s four-tier rarity system. Common ores (Tier 1) serve as the foundation for progression into Uncommon, Rare, and Exotic tiers.*  
->  
-> For full details on resource progression and planetary systems, see:  
-> [**What ASEE² Expands**](https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/wiki/What-ASEE%C2%B2-Expands)
+# 📝 **TODO Tracker (Checklist Section)**
+
+## ✔ Vanilla Ore Tasks  
+*(Only world generation is modified by ASEE²)*
+
+- [ ] Integrate Iron into ASEE² world generation  
+- [ ] Integrate Silicon into ASEE² world generation  
+- [ ] Integrate Nickel into ASEE² world generation  
+- [ ] Integrate Copper into ASEE² world generation  
+- [ ] Integrate Cobalt into ASEE² world generation
+- [ ] Integrate Lead into ASEE² world generation
+- [ ] Integrate Magnesium into ASEE² world generation
+- [ ] Integrate Gold into ASEE² world generation
+- [ ] Integrate Chromium into ASEE² world generation
+- [ ] Integrate Silver into ASEE² world generation
+- [ ] Integrate Titanium into ASEE² world generation
+- [ ] Integrate Uranium into ASEE² world generation
+- [ ] Integrate Platinum into ASEE² world generation
+- [ ] Integrate Ice into ASEE² world generation
+
+---
+
+## ✔ New ASEE² Ores — Full Implementation Checklist
+
+### **Bauxite**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen Integration  
+- [ ] Testing  
+
+### **Sulfur**
+- [ ] Model  
+- [ ] Material  
+- [x] Icon (already added)  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Graphite**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Calcium**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Phosphorus**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Potassium**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Zinc**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Tungsten**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Lithium**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Tin**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+### **Mercury (Cinnabar)**
+- [ ] Model  
+- [ ] Material  
+- [ ] Icon  
+- [ ] Voxel  
+- [ ] WorldGen  
+- [ ] Testing  
+
+---
+
