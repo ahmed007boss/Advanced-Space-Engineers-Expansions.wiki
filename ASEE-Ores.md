@@ -39,7 +39,7 @@ All Common ores are found on **most planets and moons across all sectors**, ensu
 
 ---
 
-# Uncommon Ores
+# 🟡 Uncommon Ores
 
 ASEE² reorganizes resource progression by promoting **some vanilla ores** to **Uncommon tier** and introducing **new Uncommon ores** of its own. Together, they form the backbone of mid-game industrial, research, and survival systems.
 
@@ -82,7 +82,7 @@ These ores retain their original properties but are now **rarer in distribution*
 
 ---
 
-# Rare Ores
+# 🔵 Rare Ores
 
 ASEE² introduces **new Rare-tier ores**, each found **only within a single sector**—never outside it. These ores are essential for advanced manufacturing, late-mid game research, and faction-specific technologies.
 
@@ -120,7 +120,7 @@ These ores retain their original properties but are now **rarer in distribution*
 
 ---
 
-# Exotic Ores
+# 🟣 Exotic Ores
 
 ASEE² introduces **new Exotic-tier ores**, each found on **only one unique planet** in the entire universe. These resources are the pinnacle of rarity and power—essential for endgame technologies, faction-exclusive modules, and planetary engineering breakthroughs.
 
