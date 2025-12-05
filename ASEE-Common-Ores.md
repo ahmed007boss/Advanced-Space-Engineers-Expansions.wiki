@@ -1,4 +1,4 @@
-ASEE² expands early-game resource diversity by introducing **10 new Common-tier ores**, while retaining all vanilla Common ores. Together, they form the foundation of a deeper industrial, environmental, and research progression system.
+ASEE² expands early-game resource diversity by introducing **new Common-tier ores**, while retaining all vanilla ores. Together, they form the foundation of a deeper industrial, environmental, and research progression system.
 
 All Common ores are found on **most planets and moons across all sectors**, ensuring reliable access early in any playthrough.
 
@@ -33,5 +33,6 @@ All vanilla ores will be redistributed through ASEE²’s tier-based world gener
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/ZincOre/ZincOre_Icon.png?raw=true" width="50"/> | **Zinc**       | Zn     | Galvanization, corrosion plating | Blueish-white metal | Surface and Space | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/TinOre/TinOre_Icon.png?raw=true" width="50"/> | **Tin**        | Sn     | Bronze, solder | Soft white-silver metal | Surface and Space | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/MagnetiteOre/MagnetiteOre_Icon.png?raw=true" width="50"/> | **Magnetite**  | MgT    | Magnetic systems, sensors, electric engines | Black iron oxide with metallic luster, naturally magnetic | Surface and Space | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/MercuryOre/MercuryOre_Icon.png?raw=true" width="50"/> | **Mercury**    | Hg     | Sensors, catalysts *(as cinnabar)* | Red crystalline cinnabar ore | Space Only | 0% |
 
 ---
