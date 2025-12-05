@@ -1,4 +1,4 @@
-## 🔧 What ASEE² Expands
+
 
 > ✨ **Note**: Everything described below are *examples* of a flexible, future-ready system designed for easy expansion.
 
