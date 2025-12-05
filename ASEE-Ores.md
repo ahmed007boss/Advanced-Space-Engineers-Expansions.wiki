@@ -50,7 +50,6 @@ Uncommon ores are **not found on every world**. They appear in **multiple sector
 ## 🔸 Vanilla Uncommon Ores  
 *(Originally Common in vanilla, now reclassified as Uncommon in ASEE²)*
 
-### World Generation Note  
 These ores retain their original properties but are now **rarer in distribution**, appearing only in specific biomes or sectors to better fit mid-game progression.
 
 | Icon | Ore Name       | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
