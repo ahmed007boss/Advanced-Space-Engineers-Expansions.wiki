@@ -104,7 +104,7 @@ Players or factions following different paths (like Terraformer, Industrialist, 
 
 ---
 
-### 6. **Science and Research**
+### 6. **Advanced Science and Research**
 
 The mod will provide a **hands-on research system** where data must be collected using specialized science blocks—**only under specific environmental conditions**.
 
