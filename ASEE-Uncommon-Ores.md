@@ -1,5 +1,3 @@
-# Uncommon Ores
-
 ASEE² reorganizes resource progression by promoting **some vanilla ores** to **Uncommon tier** and introducing **new Uncommon ores** of its own. Together, they form the backbone of mid-game industrial, research, and survival systems.
 
 Uncommon ores are **not found on every world**. They appear in **multiple sectors**, but are **absent from others**, encouraging interstellar exploration and strategic resource mapping.
