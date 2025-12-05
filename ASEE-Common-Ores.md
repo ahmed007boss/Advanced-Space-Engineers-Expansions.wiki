@@ -1,12 +1,10 @@
-# Common Ores
-
 ASEE² expands early-game resource diversity by introducing **10 new Common-tier ores**, while retaining all vanilla Common ores. Together, they form the foundation of a deeper industrial, environmental, and research progression system.
 
 All Common ores are found on **nearly all planets and moons across all sectors**, ensuring reliable access from the start of any playthrough.
 
 
 ---
-## 🔸 Vanilla Common Ores  
+# 🔸 Vanilla Common Ores  
 *(Included for reference — all present in vanilla Space Engineers)*
 
 | Ore Name     | Symbol | Primary Use Case | Image |
@@ -30,7 +28,7 @@ All Common ores are found on **nearly all planets and moons across all sectors**
 
 ---
 
-## 🔹 ASEE² New Common Ores  
+# 🔹 ASEE² New Common Ores  
 *(these added by ASEE)*
 
 | Ore Name       | Symbol | Primary Use Case | Image |
