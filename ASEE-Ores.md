@@ -1,4 +1,4 @@
-# Common Ores
+# 🟤 Common Ores
 
 ASEE² expands early-game resource diversity by introducing **new Common-tier ores**, while retaining all vanilla ores. Together, they form the foundation of a deeper industrial, environmental, and research progression system.
 
