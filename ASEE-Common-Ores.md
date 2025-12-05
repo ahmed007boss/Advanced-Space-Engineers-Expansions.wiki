@@ -32,18 +32,18 @@ All vanilla ores will be redistributed through ASEE²’s tier-based world gener
 # 🔹 ASEE² New Common Ores  
 
 | Icon | Ore Name       | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
-|------|----------------|--------|-----------------|------------|----------------|----------|
-|  <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/BauxiteOre/BauxiteOre_Icon.png?raw=true" width="50"/>    | **Bauxite**    | Ba     | Aluminum source | Reddish clay-like rock | Surface Only  | 0% |
-| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/SulfurOre/SulfurOre_Icon.png?raw=true" width="50"/> | **Sulfur**     | S      | Propellants, acids, batteries | Bright yellow crystal | Surface Only  | 10% |
-|      | **Graphite**   | C      | Lubricants, electrodes, circuitry | Dark flaky carbon layers | Surface Only | 0% |
-|      | **Calcium**    | Ca     | Concrete, life-support buffering | Pale white chalk rock | Surface Only | 0% |
-|      | **Phosphorus** | P      | Fertilizers, emergency lighting | White/grey powder, faint glow | Surface and Space| 0% |
-|      | **Potassium**  | K      | Batteries, agriculture | Light grey mineral salt | Surface Only  | 0% |
-|      | **Zinc**       | Zn     | Galvanization, corrosion plating | Blueish-white metal | Surface and Space | 0% |
-|      | **Tungsten**   | W      | Heavy armor, drill bits, high-temp parts | Dense dark metal | Space Only| 0% |
-|      | **Lithium**    | Li     | High-capacity batteries | Pale silver soft metal | Space Only | 0% |
-|      | **Tin**        | Sn     | Bronze, solder | Soft white-silver metal | Surface and Space | 0% |
-|      | **Mercury**    | Hg     | Sensors, catalysts *(as cinnabar)* | Red crystalline cinnabar ore | Space Only | 0% |
+|------|----------------|--------|------------------|------------|----------------|----------|
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/BauxiteOre/BauxiteOre_Icon.png?raw=true" width="50"/> | **Bauxite**    | Ba     | Aluminum source | Reddish clay-like rock | Surface Only | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/SulfurOre/SulfurOre_Icon.png?raw=true" width="50"/> | **Sulfur**     | S      | Propellants, acids, batteries | Bright yellow crystal | Surface Only | 10% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/GraphiteOre/GraphiteOre_Icon.png?raw=true" width="50"/> | **Graphite**   | C      | Lubricants, electrodes, circuitry | Dark flaky carbon layers | Surface Only | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/CalciumOre/CalciumOre_Icon.png?raw=true" width="50"/> | **Calcium**    | Ca     | Concrete, life-support buffering | Pale white chalk rock | Surface Only | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/PhosphorusOre/PhosphorusOre_Icon.png?raw=true" width="50"/> | **Phosphorus** | P      | Fertilizers, emergency lighting | White/grey powder, faint glow | Surface and Space | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/PotassiumOre/PotassiumOre_Icon.png?raw=true" width="50"/> | **Potassium**  | K      | Batteries, agriculture | Light grey mineral salt | Surface Only | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/ZincOre/ZincOre_Icon.png?raw=true" width="50"/> | **Zinc**       | Zn     | Galvanization, corrosion plating | Blueish-white metal | Surface and Space | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/TungstenOre/TungstenOre_Icon.png?raw=true" width="50"/> | **Tungsten**   | W      | Heavy armor, drill bits, high-temp parts | Dense dark metal | Space Only | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/LithiumOre/LithiumOre_Icon.png?raw=true" width="50"/> | **Lithium**    | Li     | High-capacity batteries | Pale silver soft metal | Space Only | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/TinOre/TinOre_Icon.png?raw=true" width="50"/> | **Tin**        | Sn     | Bronze, solder | Soft white-silver metal | Surface and Space | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/MercuryOre/MercuryOre_Icon.png?raw=true" width="50"/> | **Mercury**    | Hg     | Sensors, catalysts *(as cinnabar)* | Red crystalline cinnabar ore | Space Only | 0% |
 
 
 
