@@ -1,5 +1,7 @@
 ## 🔧 What ASEE² Expands
 
+> ✨ **Note**: Everything described below are *examples* of a flexible, future-ready system designed for easy expansion.
+
 ### 1. **Advanced Raw Ores and Resources**
 
 The mod significantly expands the pool of **extractable ores** and reorganizes **all ores—both vanilla and newly added—into a unified four-tier rarity system**: **Common**, **Uncommon**, **Rare**, and **Exotics**. This structure creates clear progression paths, strategic depth, and compelling reasons to explore beyond starter worlds.
