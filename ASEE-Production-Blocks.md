@@ -32,7 +32,7 @@ Each machine type has multiple **tiers**, representing technological progression
 
 ---
 
-## 💠 Tiered Production Machines
+## 🔹 Tiered Production Machines
 
 | Machine Type | Tier 1 | Tier 2 | Tier 3 | Tier 4 | Tier 5 | Tier 6 |
 |--------------|--------|--------|--------|--------|--------|--------|
@@ -55,7 +55,7 @@ Each machine type has multiple **tiers**, representing technological progression
 | **Auto-Looms** | Auto-Loom | High-Speed Loom | Industrial Weaver | Atomic Loom | Nano Loom | Quantum Fabricator |
 | **Munitions Factories** | Munitions Factory | Ballistics Plant | Industrial Ordnance | Atomic Munitions Lab | Nano Armory | Quantum Arsenal |
 | **Coater / Plating Stations** | Coater | Plating Station | Industrial Coater | Atomic Plater | Nano Coater | Quantum Plating Unit |
-| **Electroizers** | Electroizer | Arc Ionizer | Industrial Electroizer | Atomic Electroizer | Nano Ionizer | Quantum Electroizer |
+| **Electroizers** | NA | Electroizer  | Industrial Electroizer | Arc Ionizer | Nano Ionizer | Quantum Ionizer |
 
 ---
 
