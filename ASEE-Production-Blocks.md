@@ -36,10 +36,10 @@ Each machine type has multiple **tiers**, representing technological progression
 
 | Machine Type | Tier 1 | Tier 2 | Tier 3 | Tier 4 | Tier 5 | Tier 6 |
 |--------------|--------|--------|--------|--------|--------|--------|
-| **Refiners** | Refinery | Vacuum Chamber | Industry Refinery | Atomic Distiller | Nano Infuser | Quantum Condenser |
+| **Refiners** | Refinery | Blast Refinery | Industrial Refinery | Atomic Refiner | Nano Refiner | Quantum Refiner
 | **Smelters** | NA | Smelter  | Arc Furnace | Atomic Forge | Nano Forge | Quantum Crucible |
 | **Purifiers** | Ore Separator | Purifier | Industrial Purifier | Atomic Clarifier | Nano Clarifier | Quantum Vacuum Chamber |
-| **Crushers** | Crusher | hydraulic Crusher | Industrial Grinder | Nuclar Pulverizer | Nano Pulverizer | Quantum Pulverizer |
+| **Crushers** | Crusher | hydraulic Crusher | Industrial Grinder | Nuclear Pulverizer | Nano Pulverizer | Quantum Pulverizer |
 | **Compressors** | Compressor | High-Pressure Compressor | Industrial Press | Atomic Compactor | Nano Pressurizer | Quantum Compactor |
 | **Mixers** | Mixer | Turbo Mixer | Industrial Blender | Atomic Mixer | Nano Blender | Quantum Synthesizer |
 | **Fabricators** | Fabricator | Precision Fabricator | Industrial Constructor | Atomic Fabricator | Nano Constructor | Quantum Synthesizer |
