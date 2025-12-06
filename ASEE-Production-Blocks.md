@@ -38,23 +38,23 @@ Each machine type has multiple **tiers**, representing technological progression
 |--------------|--------|--------|--------|--------|--------|--------|
 | **Refiners** | Refinery | Blast Refinery | Industrial Refinery | Atomic Refiner | Nano Refiner | Quantum Refiner
 | **Smelters** | NA | Smelter  | Arc Furnace | Atomic Forge | Nano Forge | Quantum Crucible |
-| **Purifiers** | Ore Separator | Purifier | Industrial Purifier | Atomic Clarifier | Nano Clarifier | Quantum Vacuum Chamber |
-| **Crushers** | Crusher | hydraulic Crusher | Industrial Grinder | Nuclear Pulverizer | Nano Pulverizer | Quantum Pulverizer |
+| **Purifiers** | Ore Separator | Purifier | Industrial Purifier | Super Electro Magnetic Clarifier | Nano Clarifier | Quantum Vacuum Chamber |
+| **Crushers** | Crusher | hydraulic Crusher | Industrial Grinder | Plasma Pulverizer | Nano Pulverizer | Quantum Pulverizer |
 | **Compressors** | Compressor | High-Pressure Compressor | Industrial Press | Atomic Compactor | Nano Pressurizer | Quantum Compactor |
 | **Mixers** | Mixer | Turbo Mixer | Industrial Blender | Atomic Mixer | Nano Blender | Quantum Synthesizer |
 | **Fabricators** | Fabricator | Precision Fabricator | Industrial Constructor | Atomic Fabricator | Nano Constructor | Quantum Synthesizer |
 | **Assemblers** | NA | Assembler  | Industrial Assembler | Mechanized Assembler | Nano Robotic Assembler | Quantum Heavy Assembler |
 | **Wire Drawers** | Wire Drawer | Precision Winder | Industrial Wire Loom | Atomic Wire Spooler | Nano Wire Former | Quantum Conductor |
-| **Plate Stamps** | Plate Stamp | Hydraulic Press | Industrial Stamping | Atomic Plate Former | Nano Stamping | Quantum Molder |
-| **Extruders** | Extruder | Precision Extruder | Industrial Extruder | Atomic Extruder | Nano Extruder | Quantum Extruder |
-| **Ceramics Furnaces** | Ceramics Furnace | Kiln Reactor | Industrial Ceramizer | Atomic Ceramizer | Nano Ceramizer | Quantum Ceramizer |
+| **Plate Stamps** | NA | Plate Stamp  | Industrial Stamping | Heavy Hydraulic Press | Plasma Press | Quantum Molder |
+| **Extruders** | NA | Extruder  | Industrial Extruder | Atomic-Precise Extruder| Nano Extruder | Quantum Tunnel Extruder |
+| **Ceramics Furnaces** | Ceramics Furnace | Kiln Reactor | Industrial Ceramizer | Laser Ceramizer | Nano Ceramizer | Quantum Ceramizer |
 | **Cement Kilns** | Cement Kiln | Rotary Kiln | Industrial Cementer | Atomic Cementer | Nano Cementer | Quantum Cementer |
-| **Incinerators** | NA | Incinerator | Industrial Incinerator | Plasma Incinerator | Nano Incinerator | Quantum Annihilator |
+| **Incinerators** | NA | Incinerator | Industrial Incinerator | nuclear Incinerator | Plasma Burner | Antimatter Annihilator |
 | **Chemical Refineries** | NA | Chemical Refinery | Industrial Chemical Planet | Nuclear ChemLab | Nano ChemCore | Quantum SynthLab |
-| **Microelectronics Factories** | NA | Electronic Circuits Lab | Industrial Microelectronics Lab | Microelectronics Printer | Nanoelectronics Printer | Quantum Circuit Assembler |
+| **Microelectronics Factories** | NA | Electronic Circuits Lab | Industrial Microelectronics Lab | Microelectronics Laser Printer | Nanoelectronics Printer | Quantum Circuit Assembler |
 | **Auto-Looms** | Auto-Loom | High-Speed Loom | Industrial Weaver | Atomic Loom | Nano Loom | Quantum Fabricator |
 | **Munitions Factories** | Munitions Factory | Ballistics Plant | Industrial Ordnance | Atomic Munitions Lab | Nano Armory | Quantum Arsenal |
-| **Coater / Plating Stations** | Coater | Plating Station | Industrial Coater | Atomic Plater | Nano Coater | Quantum Plating Unit |
+| **Coater / Plating Stations** | NA | Coater  Station | Industrial Coater | Laser Coater | Nano Plater | Quantum Plating Unit |
 | **Electroizers** | NA | Electroizer  | Industrial Electroizer | Arc Ionizer | Nano Ionizer | Quantum Ionizer |
 
 ---
