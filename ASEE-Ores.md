@@ -56,6 +56,9 @@ These are the purified versions of some of common ores, Purified using **Purifie
 |  | **Purified Magnetite Nugget** | Magnetite | 1 | Purifiers | Concentrated magnetic iron fragments | 1.6 | 0% |
 |  | **Purified Silicon Nugget** | Silicon | 1 | Purifiers | Clean silicon fragments, easier to process into wafers or glass | 1.7 | 0% |
 
+|  | **Purified Sulfur Crystals** | Sulfur | 1 | Purifiers | Clean sulfur crystals for propellants, acids, and batteries | 1.8 | 0% |
+|  | **Purified Mercury Crystals** | Mercury | 1 | Purifiers | Solid purified mercury crystals for high-tech sensors and catalysts | 2.5 | 0% |
+
 ---
 
 # 🟡 Uncommon Ores
