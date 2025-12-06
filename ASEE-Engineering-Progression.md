@@ -92,5 +92,11 @@ Engineers now gain **freedom of movement within planetary atmospheres**, enablin
   - Extended-range communication devices.  
   - Atmospheric and environmental data collection instruments (pressure, temperature, wind, chemical composition).
 
+- **Explosive Weapons Technologies**
+  - **Unguided rockets** as early offensive/defensive weapons.
+  - **Basic heat seeking missile ** with simple stabilization (no advanced guidance yet).
+  - **Chemical explosives** used in mining charges, breaching devices, and defensive traps.
+  - Small warheads using chemical propellants and fragmentation casings.
+
 ### Player Experience
 Exoflight Engineering significantly expands **mobility and exploration potential**. Players can traverse large distances, reach elevated terrain, and access previously isolated resources. Production becomes more efficient through automation, while solid-fuel thrusters allow early experimentation with spacebound travel. This stage sets the foundation for **industrial and planetary-scale engineering**.
