@@ -56,3 +56,41 @@ Players rely on whatever resources they can extract locally. Machines are slow, 
 
 
 ---
+## 🔹 Tier 2: Exoflight Engineering
+
+Engineers now gain **freedom of movement within planetary atmospheres**, enabling access to previously unreachable locations and resources. This stage emphasizes mobility, early flight, and improved industrial capabilities while still relying on planet-bound power systems.
+
+### Key Capabilities
+- Medium-range exploration using **wheeled and flying vehicles**.  
+- Operation of **atmospheric thrusters** and early aerodynamic flight systems.  
+- Enhanced extraction and transportation of distant resources.  
+- Early automation with **conveyor-based production lines**.  
+- Extended sensing, scanning, and environmental monitoring.  
+- Improved energy storage and management systems.  
+- Communication over longer distances with early telemetry and remote control.
+
+### Technological Breakthroughs
+- **Advanced Energy Systems**  
+  - Improved renewable energy generation (enhanced solar, wind).  
+  - **Rechargeable batteries** for vehicles, tools, and base equipment.  
+
+- **Atmospheric Flight & Mobility**  
+  - **Atmospheric thrusters** for flying vehicles.  
+  - Basic aerodynamic design for aircraft and drone platforms.  
+  - **Solid-fuel propulsion** usable both on ground and for low-space maneuvers.
+
+- **Metalworking & Material Science**  
+  - Advanced metalworking techniques.  
+  - Production of higher-grade alloys and reinforced structural components.  
+
+- **Early Automation & Production**  
+  - Conveyor-driven production lines.  
+  - Basic automated assemblers and material handling.  
+
+- **Enhanced Sensors & Communication**  
+  - Cameras and remotely controlled observation tools.  
+  - Extended-range communication devices.  
+  - Atmospheric and environmental data collection instruments (pressure, temperature, wind, chemical composition).
+
+### Player Experience
+Exoflight Engineering significantly expands **mobility and exploration potential**. Players can traverse large distances, reach elevated terrain, and access previously isolated resources. Production becomes more efficient through automation, while solid-fuel thrusters allow early experimentation with spacebound travel. This stage sets the foundation for **industrial and planetary-scale engineering**.
