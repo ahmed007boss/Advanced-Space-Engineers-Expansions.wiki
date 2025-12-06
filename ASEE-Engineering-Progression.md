@@ -16,7 +16,7 @@ The earliest stage of development. Engineers operate with extremely limited infr
 ### Technological Breakthroughs
 - **Basic Metallurgy & Material Handling**  
   - Extraction and smelting of raw ores into first-generation metals  
-  - Production of simple alloys and structural metals  
+  - Production of simple structural components   
   - Basic purification methods (heated separation, washing, crushing)
 
 - **Early Mechanical Engineering**  
@@ -41,7 +41,7 @@ The earliest stage of development. Engineers operate with extremely limited infr
   - Early base beacons and low power small antennas  
 
 
-- ** Early tier 1 production blocks **  such as 
+- **Early tier 1 production blocks**  such as 
     - Crusher  
     - Refinery  
     - Basic Purifier (Ore Separator)  
