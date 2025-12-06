@@ -40,6 +40,23 @@ All Common ores are found on **most planets and moons across all sectors**, ensu
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/MercuryOre/MercuryOre_Icon.png?raw=true" width="50"/> | **Mercury**    | Hg     | Sensors, catalysts *(as cinnabar)* | Red crystalline cinnabar ore | Space Only | 0% |
 
 ---
+## 🔹 Common Purified Ores  
+
+These are the purified versions of some of common ores, Purified using **Purifiers** blocks.  
+
+| Icon | Purified Ore | Source Ore | Tier | Processed At | Description | Value Index | Progress |
+|------|--------------|------------|------|--------------|-------------|-------------|----------|
+|  | **Purified Iron Nugget** | Iron | 1 | Purifiers | Cleaned iron fragments, higher yield for smelting | 1.2 | 0% |
+|  | **Purified Nickel Nugget** | Nickel | 1 | Purifiers | High-purity nickel fragments for batteries and alloys | 1.5 | 0% |
+|  | **Purified Copper Nugget** | Copper | 1 | Purifiers | Clean copper fragments for wiring and electronics | 1.3 | 0% |
+|  | **Purified Cobalt Nugget** | Cobalt | 1 | Purifiers | High-purity cobalt for drill bits and machinery | 1.8 | 0% |
+|  | **Purified Lead Nugget** | Lead | 1 | Purifiers | Clean lead fragments for shielding and ballast | 1.4 | 0% |
+|  | **Purified Zinc Nugget** | Zinc | 1 | Purifiers | Clean zinc fragments for corrosion-resistant plating | 1.5 | 0% |
+|  | **Purified Tin Nugget** | Tin | 1 | Purifiers | High-purity tin fragments for soldering and alloys | 1.4 | 0% |
+|  | **Purified Magnetite Nugget** | Magnetite | 1 | Purifiers | Concentrated magnetic iron fragments | 1.6 | 0% |
+|  | **Purified Silicon Nugget** | Silicon | 1 | Purifiers | Clean silicon fragments, easier to process into wafers or glass | 1.7 | 0% |
+
+---
 
 # 🟡 Uncommon Ores
 
