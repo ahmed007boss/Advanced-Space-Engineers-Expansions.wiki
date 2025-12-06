@@ -10,7 +10,7 @@ Each machine type has multiple **tiers**, representing technological progression
 | Machine Type | Description |
 |--------------|-------------|
 | **Refiners** | Machines that process raw ores or molten metals into refined base materials, primarily ingots. While they can produce simple components like plates or screws, they do so with very low efficiency. Their core purpose is high-volume metal purification, not precision manufacturing. |
-| **Smelters** | High-temperature furnaces that melt refined ores or scrap into **molten metal**, then cast it into **ingots, sheets, or basic alloys**. Higher throughput than Refiners for pure metal production. |
+| **Smelters** | High-temperature furnaces that melt ores or purified ores or scrap into **molten metal**, Higher throughput than Refiners for pure metal production. |
 | **Purifiers** | Advanced separators that extract **high-purity ore** from crushed rock. More efficient than basic Ore Separators; often required for Uncommon+ tier materials. |
 | **Crushers** | Break large ore chunks into **fine powders or granules**, enabling chemical processing, mixing, or sintering in downstream machines. |
 | **Compressors** | Densify powders, fibers, or loose materials into **solid preforms, pellets, or compacted stock** for forging, extrusion, or storage. |
