@@ -101,6 +101,35 @@ These ores retain their original properties but are now **rarer in distribution*
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Uncommon/SeleniumOre/SeleniumOre_Icon.png?raw=true" width="50"/> | **Selenium**   | Se     | Solar efficiency boosters | Red-gray crystalline powder | Solar-Facing Hemispheres | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Uncommon/ManganeseOre/ManganeseOre_Icon.png?raw=true" width="50"/> | **Manganese**  | Mn     | Steel hardening, corrosion resistance | Dark brown with metallic sheen | Swamp or Acidic Biomes | 0% |
 
+
+---
+
+## 🔹 Uncommon Purified Ores
+
+These are the purified versions of uncommon ores in ASEE².  
+Purification separates the raw rock from its internal ore, producing **purified nuggets, chunks, crystals, flakes, or shards** and generating slag as a byproduct.
+
+| Icon | Purified Ore Name | Symbol | Primary Use | Appearance | Spawn Location | Progress | Form |
+|------|------------------|--------|-------------|------------|----------------|----------|------|
+| <img src="" width="50"/> | **Purified Magnesium Nugget** | Mg | Flares, lightweight frames | Light grey metallic nugget | Surface and Space | 0% | Nugget |
+| <img src="" width="50"/> | **Purified Gold Nugget** | Au | High-end circuits, connectors | Bright yellow metallic nugget | Surface and Space | 0% | Nugget |
+| <img src="" width="50"/> | **Purified Chromium Chunk** | Cr | Hardened alloys, corrosion resistance | Shiny silvery metallic chunk | Surface and Space | 0% | Chunk |
+| <img src="" width="50"/> | **Purified Silver Nugget** | Ag | Sensors, precision electronics | Bright white metallic nugget | Surface and Space | 0% | Nugget |
+| <img src="" width="50"/> | **Purified Titanium Chunk** | Ti | High-strength frames, aerospace parts | Pale silver metallic chunk | Surface and Space | 0% | Chunk |
+| <img src="" width="50"/> | **Purified Tungsten Chunk** | W | Heavy armor, drill bits, high-temp parts | Dense gunmetal-gray metallic chunk | Surface and Space | 0% | Chunk |
+| <img src="" width="50"/> | **Purified Lithium Flake** | Li | High-capacity batteries, grid stabilization | Pale silver thin flake | Surface and Space | 0% | Flake |
+| <img src="" width="50"/> | **Purified Bauxite Shard** | Ba | Primary source for aluminum production | Rust-red clay-like shard | Surface Only | 0% | Shard |
+| <img src="" width="50"/> | **Purified Vanadium Chunk** | V | High-stress alloys, drill upgrades | Steel-gray with violet streaks | Surface & Space | 0% | Chunk |
+| <img src="" width="50"/> | **Purified Molybdenum Chunk** | Mo | Heat-resistant reactors, engines | Silvery-blue reflective chunk | Volcanic Worlds | 0% | Chunk |
+| <img src="" width="50"/> | **Purified Cobaltite Chunk** | CoT | Advanced batteries, blue-light sensors | Metallic silver with pink flecks | Deep Crust Only | 0% | Chunk |
+| <img src="" width="50"/> | **Purified Niobium Chunk** | Nb | Superconductors, mag-lev systems | Iridescent dark grey chunk | Asteroid Belts | 0% | Chunk |
+| <img src="" width="50"/> | **Purified Zircon Crystal** | Zr | Radiation-resistant viewports | Golden-brown translucent crystal | High-Radiation or Ice Worlds | 0% | Crystal |
+| <img src="" width="50"/> | **Purified Barite Pebble** | BaR | Ballast, radiation shielding slurry | Heavy white chalky pebble | Oceanic or Sedimentary Planets | 0% | Pebble |
+| <img src="" width="50"/> | **Purified Ilmenite Shard** | Ilm | Titanium dioxide for coatings | Black magnetic shard | Lunar Regolith Worlds | 0% | Shard |
+| <img src="" width="50"/> | **Purified Gallium Flake** | Ga | Thermal paste, liquid-cooled circuits | Silvery thin flake | Warm Desert Worlds | 0% | Flake |
+| <img src="" width="50"/> | **Purified Selenium Crystal** | Se | Solar efficiency boosters | Red-gray crystalline shard | Solar-Facing Hemispheres | 0% | Crystal |
+| <img src="" width="50"/> | **Purified Manganese Chunk** | Mn | Steel hardening, corrosion resistance | Dark brown metallic chunk | Swamp or Acidic Biomes | 0% | Chunk |
+
 ---
 
 # 🔵 Rare Ores
