@@ -27,6 +27,7 @@ All Common ores are found on **most planets and moons across all sectors**, ensu
 
 | Icon | Ore Name       | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
 |------|----------------|--------|------------------|------------|----------------|----------|
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/CoalOre/CoalOre_Icon.png?raw=true" width="50"/> | **Gravel** | GRV | Byproduct of purifying ores, can be used in minor crafting or as filler material | Small mixed mineral rocks | Surface Only | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/CoalOre/CoalOre_Icon.png?raw=true" width="50"/> | **Coal** | C | Fuel, carbon processing, steelmaking additive | Black porous carbon-rich rock | Surface Only | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/SulfurOre/SulfurOre_Icon.png?raw=true" width="50"/> | **Sulfur**     | S      | Propellants, acids, batteries | Bright yellow crystal | Surface Only | 10% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Common/GraphiteOre/GraphiteOre_Icon.png?raw=true" width="50"/> | **Graphite**   | KC      | Lubricants, electrodes, circuitry | Dark flaky carbon layers | Surface Only | 0% |
