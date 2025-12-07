@@ -87,6 +87,7 @@ These ores retain their original properties but are now **rarer in distribution*
 
 | Icon | Ore Name       | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
 |------|----------------|--------|------------------|------------|----------------|----------|
+|  <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Uncommon/BituminousOre/BituminousOre_Icon.png?raw=true" width="50"/>    | **Bituminous**   | Bt | Feedstock for heavy fuel, synthetic lubricants, and polymer production | Black, tar-like sludge; non-metallic, glossy sheen | Surface and Space | 0% |
 |  <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Uncommon/TungstenOre/TungstenOre_Icon.png?raw=true" width="50"/>    | **Tungsten**   | W      | Heavy armor, drill bits, high-temp parts | Dense gunmetal-gray metal | Surface and Space | 0% |
 |   <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Uncommon/LithiumOre/LithiumOre_Icon.png?raw=true" width="50"/>   | **Lithium**    | Li     | High-capacity batteries, grid stabilization | Pale silver soft metal | Surface and Space | 0% |
 |   <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Uncommon/BauxiteOre/BauxiteOre_Icon.png?raw=true" width="50"/>   | **Bauxite**    | Ba     | Primary source for aluminum production | Rust-red clay-like rock | Surface Only | 0% |
