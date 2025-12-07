@@ -230,6 +230,54 @@ Tier 4 is a massive shift in gameplay:
    - Microelectronics unlock smarter drones, missiles, and autonomous grids.  
    - Nuclear systems allow construction of **interplanetary infrastructure**, massive reactors, and high-energy experimental grids.
 
-Atomic Engineering is the gateway to **post‑atomic, continuum‑scale technologies** in Tier 5.
-
 ---
+## 🔹 Tier 5: Continuum Engineering
+
+At Tier 5, engineers advance into **frontier physics, nanoscale manipulation, and high-energy plasma systems**, enabling capabilities far beyond conventional matter and energy constraints. Grids become highly autonomous, adaptive, and capable of interstellar-scale operations.
+
+### Key Capabilities
+- Construction of **nano-enhanced grids** with **basic self-repairing** features (repairs minor damage, HP 85%+, consuming only energy, no material)  
+- High-efficiency **fusion reactors** and ultra-dense energy cells  
+- Advanced propulsion for planetary and interstellar travel:  
+  - **Pulsed Plasma Thrusters** (electric-powered)  
+  - **Pulsed Plasma Rockets** (nuclear/fusion-powered)  
+  - High-efficiency advanced ion engines  
+- Early **FTL-capable jump drives** for rapid interstellar traversal (high resource cost and cooldown)  
+- **Gravity generators** enabling artificial gravity for large or mobile grids  
+- Plasma-based tools, drills, and turrets for industrial and combat applications  
+- Controlled **thermonuclear, fusion, and hydrogen warheads** for precision and strategic deployments  
+- Nanoscale material processing, self-assembling components, and adaptive armor  
+
+### Technological Breakthroughs
+
+- 🧬 **Nanotechnology & Nanorobotics**  
+  - Nano-fabricators capable of producing highly refined materials and components  
+  - **Basic self-repairing grid structures** for minor damage without consuming resources  
+  - Molecular-level production for extreme material efficiency  
+
+- 🔥 **Plasma Systems & Weapons**  
+  - **Pulsed Plasma Thrusters** for electric-powered maneuvering  
+  - **Pulsed Plasma Rockets** for nuclear/fusion propulsion  
+  - Plasma cutters and assembly tools for precision industrial applications  
+  - Plasma turrets and directed-energy weapons for both defense and offense  
+
+- ⚡ **High-Energy Power Systems**  
+  - Fusion reactors with high-density energy output  
+  - Advanced energy storage cells capable of powering massive grids and high-energy weapons  
+  - Efficient energy distribution systems across mobile and stationary grids  
+
+- 🌌 **Interstellar Propulsion & FTL Drives**  
+	- **Pulsed Plasma Thruster (PPT):** Electric-powered high-thrust propulsion for space maneuvers, consuming substantial energy.  
+	- **Pulsed Plasma Rocket (PPR):** Nuclear/fusion-fueled thruster delivering extreme thrust for long-duration or interstellar travel.
+	- Early experimental FTL jump drives enabling long-distance planetary travel with cooldown and high resource consumption  
+
+- 🪐 **Gravity & Environmental Control**  
+  - Basic artificial gravity generators  
+  - Advanced environmental stabilization for life-support and sensitive industrial operations  
+
+### Player Experience
+Continuum Engineering pushes the **limits of player capability**:  
+- Grids operate with **basic self-repairing autonomy**, restoring minor damage using only energy  
+- Players can traverse interplanetary and early interstellar distances  
+- Nano and plasma technologies allow **extreme industrial efficiency**, precision construction, and high-energy combat  
+- Fusion and plasma power systems enable previously impossible constructions, high-energy weaponry, and advanced mobile grids  
