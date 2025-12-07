@@ -14,34 +14,34 @@ The earliest stage of development. Engineers operate with extremely limited infr
 - Rudimentary survival engineering.
 
 ### Technological Breakthroughs
-- **Basic Metallurgy & Material Handling**  
+#### **Basic Metallurgy & Material Handling**  
   - Extraction and smelting of raw ores into first-generation metals  
   - Production of simple structural components   
   - Basic purification methods (heated separation, washing, crushing)
 
-- **Early Mechanical Engineering**  
+#### **Early Mechanical Engineering**  
   - Wheel-based mobility systems  
   - Basic Manual or low-power actuators (winches, pistons, simple hinges)  
 
-- **Primitive Energy Production**  
+#### **Primitive Energy Production**  
   - **Low-output renewable generators** (solar panels, wind spinners)  
   - **Coal and biomass burners** for emergency or portable power  
   - **Disposable Single-use Chemical Batteries ** for low consumption power grids.
 
-- **Basic Scanner & Sensor Systems**  
+#### **Basic Scanner & Sensor Systems**  
   - Short-range ore scanners  
   - Simple atmospheric probes (temperature, pressure, oxygen detection)  
 
-- **Primitive Weapons & Defenses**  
+#### **Primitive Weapons & Defenses**  
   - **Basic ballistic firearms** and tools for personal and grid defense  
   - Low-tier ammunition crafted from raw materials  
   - basic armor plating and structural reinforcement
 
-- **Very Short-Range Communication Devices**  
+#### **Very Short-Range Communication Devices**  
   - Early base beacons and low power small antennas  
 
 
-- **Early tier 1 production blocks**  such as 
+#### **Early tier 1 production blocks**  such as 
     - Crusher  
     - Refinery  
     - Basic Purifier (Ore Separator)  
@@ -70,29 +70,29 @@ Engineers now gain **freedom of movement within planetary atmospheres**, enablin
 - Communication over longer distances with early telemetry and remote control.
 
 ### Technological Breakthroughs
-- **Advanced Energy Systems**  
+#### **Advanced Energy Systems**  
   - Improved renewable energy generation (enhanced solar, wind).  
   - **Rechargeable batteries** for vehicles, tools, and base equipment.  
 
-- **Atmospheric Flight & Mobility**  
+#### **Atmospheric Flight & Mobility**  
   - **Atmospheric thrusters** for flying vehicles.  
   - Basic aerodynamic design for aircraft and drone platforms.  
   - **Solid-fuel propulsion** usable both on ground and for low-space maneuvers.
 
-- **Metalworking & Material Science**  
+#### **Metalworking & Material Science**  
   - Advanced metalworking techniques.  
   - Production of higher-grade alloys and reinforced structural components.  
 
-- **Early Automation & Production**  
+#### **Early Automation & Production**  
   - Conveyor-driven production lines.  
   - Basic automated assemblers and material handling.  
 
-- **Enhanced Sensors & Communication**  
+#### **Enhanced Sensors & Communication**  
   - Cameras and remotely controlled observation tools.  
   - Extended-range communication devices.  
   - Atmospheric and environmental data collection instruments (pressure, temperature, wind, chemical composition).
 
-- **Explosive Weapons Technologies**
+#### **Explosive Weapons Technologies**
   - **Unguided rockets** as early offensive/defensive weapons.
   - **Basic heat seeking missile ** with simple stabilization (no advanced guidance yet).
   - **Chemical explosives** used in mining charges, breaching devices, and defensive traps.
