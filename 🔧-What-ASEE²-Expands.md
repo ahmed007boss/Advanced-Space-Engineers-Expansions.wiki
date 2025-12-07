@@ -4,14 +4,14 @@
 
 ### 1. **Advanced Raw Ores and Resources**
 
-The mod significantly expands the pool of **extractable ores** and reorganizes **all ores—both vanilla and newly added—into a unified four-tier rarity system**: **Common**, **Uncommon**, **Rare**, and **Exotics**. This structure creates clear progression paths, strategic depth, and compelling reasons to explore beyond starter worlds.
+The mod significantly expands the pool of **extractable ores** and reorganizes **all ores—both vanilla and newly added—into a unified four-tier rarity system**: **Common**, **Uncommon**, **Rare**, and **Exotic**. This structure creates clear progression paths, strategic depth, and compelling reasons to explore beyond starter worlds.
 
 - **Common**: Found on nearly all planets and moons across all sectors. Includes most vanilla ores (e.g., Iron, Silicon, Nickel) and new base-level ores. Used for early-game construction and basic systems.  
 - **Uncommon**: Present in **multiple sectors**, but absent from others. Requires interstellar travel to locate reliable sources. Often required for intermediate components and environmental protection systems.  
 - **Rare**: Exclusive to **a single sector**—may appear on several (or all) planets within that sector, but **never outside it**. Essential for advanced manufacturing, research infrastructure, and mid-to-late game progression.  
-- **Exotics**: Truly unique—**only one planet** in the entire universe contains this ore. These are always high-tier (Tier 5–6) resources, required for endgame technologies, faction-exclusive modules, or terraforming breakthroughs.
+- **Exotic**: Truly unique—**only one planet** in the entire universe contains this ore. These are always high-tier (Tier 5–6) resources, required for endgame technologies, faction-exclusive modules, or terraforming breakthroughs.
 
-> In multiplayer, **Rare** and **Exotics** become high-value strategic assets. Because they cannot be substituted or replicated, controlling access naturally drives competition, trade dependencies, and faction formation.
+> In multiplayer, **Rare** and **Exotic** become high-value strategic assets. Because they cannot be substituted or replicated, controlling access naturally drives competition, trade dependencies, and faction formation.
 
 
 ### 2. **Advanced Industrialization**  

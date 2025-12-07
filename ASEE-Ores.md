@@ -46,17 +46,17 @@ These are the purified versions of some of common ores, Purified using **Purifie
 
 | Icon | Purified Ore name      | Source Ore | Description | Value Index | Progress |
 |------|------------------------|------------|-------------|-------------|----------|
-|  | **Purified Iron Nugget** | Iron | Cleaned iron fragments, higher yield for smelting | 1.2 | 0% |
-|  | **Purified Nickel Nugget** | Nickel | High-purity nickel fragments for batteries and alloys | 1.5 | 0% |
-|  | **Purified Copper Nugget** | Copper | Clean copper fragments for wiring and electronics | 1.3 | 0% |
-|  | **Purified Cobalt Nugget** | Cobalt | High-purity cobalt for drill bits and machinery | 1.8 | 0% |
-|  | **Purified Lead Nugget** | Lead | Clean lead fragments for shielding and ballast | 1.4 | 0% |
-|  | **Purified Zinc Nugget** | Zinc | Clean zinc fragments for corrosion-resistant plating | 1.5 | 0% |
-|  | **Purified Tin Nugget** | Tin | High-purity tin fragments for soldering and alloys | 1.4 | 0% |
-|  | **Purified Magnetite Nugget** | Magnetite | Concentrated magnetic iron fragments | 1.6 | 0% |
-|  | **Purified Silicon Nugget** | Silicon | Clean silicon fragments, easier to process into wafers or glass | 1.7 | 0% |
-|  | **Purified Sulfur Crystals** | Sulfur | Clean sulfur crystals for propellants, acids, and batteries | 1.8 | 0% |
-|  | **Purified Mercury Crystals** | Mercury | Solid purified mercury crystals for high-tech sensors and catalysts | 2.5 | 0% |
+|  | **Purified Iron Nugget** | Iron | Cleaned iron fragments with shiny dark silver metallic appearance | 1.2 | 0% |
+|  | **Purified Nickel Nugget** | Nickel | Bright green-tinted metallic fragments with polished surface | 1.5 | 0% |
+|  | **Purified Copper Nugget** | Copper | Clean orange-brown metallic fragments with lustrous sheen | 1.3 | 0% |
+|  | **Purified Cobalt Nugget** | Cobalt | Deep blue metallic fragments with smooth, reflective surface | 1.8 | 0% |
+|  | **Purified Lead Nugget** | Lead | Dull grey dense fragments with matte metallic finish | 1.4 | 0% |
+|  | **Purified Zinc Nugget** | Zinc | Blueish-white metallic fragments with bright, silvery appearance | 1.5 | 0% |
+|  | **Purified Tin Nugget** | Tin | Soft white-silver metallic fragments with smooth, malleable surface | 1.4 | 0% |
+|  | **Purified Magnetite Nugget** | Magnetite | Black iron oxide fragments with metallic luster and magnetic properties | 1.6 | 0% |
+|  | **Purified Silicon Nugget** | Silicon | Glossy black shard fragments with crystalline structure | 1.7 | 0% |
+|  | **Purified Sulfur Crystals** | Sulfur | Bright yellow crystalline fragments with translucent, glassy appearance | 1.8 | 0% |
+|  | **Purified Mercury Crystals** | Mercury | Solid red crystalline fragments with metallic sheen from cinnabar | 2.5 | 0% |
 
 
 
@@ -115,24 +115,24 @@ Purification separates the raw rock from its internal ore, producing **purified 
 
 | Icon | Purified Ore name      | Source Ore | Description | Value Index | Progress |
 |------|------------------------|------------|-------------|-------------|----------|
-| <img src="" width="50"/> | **Purified Magnesium Nugget** | Magnesium | Clean magnesium grains for flares, casings, and lightweight alloys | 1 | 0% |
-| <img src="" width="50"/> | **Purified Gold Nugget** | Gold | Refined conductive gold for precision circuits and micro‑connectors | 1 | 0% |
-| <img src="" width="50"/> | **Purified Chromium Chunk** | Chromium | Corrosion‑proof chromium crystals for hard alloys and protective coatings | 1 | 0% |
-| <img src="" width="50"/> | **Purified Silver Nugget** | Silver | High‑purity silver grains for sensors, optics, and low‑loss wiring | 1 | 0% |
-| <img src="" width="50"/> | **Purified Titanium Chunk** | Titanium | Aerospace‑grade titanium fragments for ultra‑strong frames | 1 | 0% |
-| <img src="" width="50"/> | **Purified Tungsten Chunk** | Tungsten | Dense tungsten solids for high‑temp machinery and armor cores | 1 | 0% |
-| <img src="" width="50"/> | **Purified Lithium Flake** | Lithium | Clean lithium flakes for advanced batteries and energy stabilizers | 1 | 0% |
-| <img src="" width="50"/> | **Purified Bauxite Shard** | Bauxite | Alumina‑rich bauxite shards for aluminum smelting and lightweight metals | 1 | 0% |
-| <img src="" width="50"/> | **Purified Vanadium Chunk** | Vanadium | Strength‑boosting vanadium solids for industrial steel and drill alloys | 1 | 0% |
-| <img src="" width="50"/> | **Purified Molybdenum Chunk** | Molybdenum | Heat‑stable molybdenum crystals for reactors and thermal engines | 1 | 0% |
-| <img src="" width="50"/> | **Purified Cobaltite Chunk** | Cobaltite | High‑grade cobalt extract for batteries, magnets, and blue‑light optics | 1 | 0% |
-| <img src="" width="50"/> | **Purified Niobium Chunk** | Niobium | Superconductor‑ready niobium for mag‑lev coils and cryo systems | 1 | 0% |
-| <img src="" width="50"/> | **Purified Zircon Crystal** | Zircon | Radiation‑tolerant zircon crystals for lenses and reactor viewports | 1 | 0% |
-| <img src="" width="50"/> | **Purified Barite Pebble** | Barite | Dense barite stones for shielding slurries and industrial ballast | 1 | 0% |
-| <img src="" width="50"/> | **Purified Ilmenite Shard** | Ilmenite | Titanium‑oxide rich shards for coatings, catalysts, and pigments | 1 | 0% |
-| <img src="" width="50"/> | **Purified Gallium Flake** | Gallium | Soft gallium flakes for cooling compounds and liquid‑metal circuits | 1 | 0% |
-| <img src="" width="50"/> | **Purified Selenium Crystal** | Selenium | Clean selenium crystals for photovoltaics and efficiency boosters | 1 | 0% |
-| <img src="" width="50"/> | **Purified Manganese Chunk** | Manganese | Purified manganese solids for steel hardening and corrosion control | 1 | 0% |
+| <img src="" width="50"/> | **Purified Magnesium Nugget** | Magnesium | Light grey powdery grains with metallic sheen | 1.5 | 0% |
+| <img src="" width="50"/> | **Purified Gold Nugget** | Gold | Bright yellow metallic fragments with lustrous, reflective surface | 1.8 | 0% |
+| <img src="" width="50"/> | **Purified Chromium Chunk** | Chromium | Shiny silvery crystalline chunks with mirror-like finish | 1.7 | 0% |
+| <img src="" width="50"/> | **Purified Silver Nugget** | Silver | Bright white metallic grains with high reflectivity and smooth surface | 1.6 | 0% |
+| <img src="" width="50"/> | **Purified Titanium Chunk** | Titanium | Pale silver matte metallic fragments with dull, non-reflective finish | 1.8 | 0% |
+| <img src="" width="50"/> | **Purified Tungsten Chunk** | Tungsten | Dense gunmetal-gray metallic chunks with heavy, solid appearance | 1.9 | 0% |
+| <img src="" width="50"/> | **Purified Lithium Flake** | Lithium | Pale silver soft metallic flakes with malleable, shiny surface | 1.6 | 0% |
+| <img src="" width="50"/> | **Purified Bauxite Shard** | Bauxite | Rust-red clay-like shards with earthy, granular texture | 1.5 | 0% |
+| <img src="" width="50"/> | **Purified Vanadium Chunk** | Vanadium | Steel-gray metallic chunks with violet streaks and metallic sheen | 1.7 | 0% |
+| <img src="" width="50"/> | **Purified Molybdenum Chunk** | Molybdenum | Silvery-blue crystalline chunks with reflective, mirror-like surface | 1.8 | 0% |
+| <img src="" width="50"/> | **Purified Cobaltite Chunk** | Cobaltite | Metallic silver chunks with pink flecks and crystalline structure | 1.7 | 0% |
+| <img src="" width="50"/> | **Purified Niobium Chunk** | Niobium | Iridescent dark gray metallic chunks with blue sheen and reflective surface | 1.8 | 0% |
+| <img src="" width="50"/> | **Purified Zircon Crystal** | Zircon | Golden-brown translucent crystals with glassy, gem-like appearance | 1.7 | 0% |
+| <img src="" width="50"/> | **Purified Barite Pebble** | Barite | Heavy white chalky pebbles with dense, matte mineral appearance | 1.5 | 0% |
+| <img src="" width="50"/> | **Purified Ilmenite Shard** | Ilmenite | Black magnetic sand-like shards with metallic luster | 1.6 | 0% |
+| <img src="" width="50"/> | **Purified Gallium Flake** | Gallium | Silvery metallic flakes with soft, liquid-like appearance when warm | 1.8 | 0% |
+| <img src="" width="50"/> | **Purified Selenium Crystal** | Selenium | Red-gray crystalline powder with brittle, glassy fragments | 1.7 | 0% |
+| <img src="" width="50"/> | **Purified Manganese Chunk** | Manganese | Dark brown metallic chunks with metallic sheen and dense appearance | 1.6 | 0% |
 
 
 ---
@@ -162,7 +162,7 @@ These ores retain their original properties but are now **rarer in distribution*
 
 | Icon | Ore Name         | Symbol | Primary Use Case | Appearance | Spawn Location | Progress |
 |------|------------------|--------|------------------|------------|----------------|----------|
-| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/RheniumOre/RheniumO  re_Icon.png?raw=true" width="50"/> | **Rhenium**      | Re     | Ultra-high-temp alloys, plasma thrusters | Mirror-like silvery metal that reflects surroundings | Volcanic or Lava Worlds (Sector-Limited) | 0% |
+| <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/RheniumOre/RheniumOre_Icon.png?raw=true" width="50"/> | **Rhenium**      | Re     | Ultra-high-temp alloys, plasma thrusters | Mirror-like silvery metal that reflects surroundings | Volcanic or Lava Worlds (Sector-Limited) | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/HafniumOre/HafniumOre_Icon.png?raw=true" width="50"/> | **Hafnium**      | Hf     | Neutron-absorbing reactor control rods | Obsidian-black with red internal glow | High-Radiation Worlds (Sector-Limited) | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/TelluriumOre/TelluriumOre_Icon.png?raw=true" width="50"/> | **Tellurium**    | Te     | Solar cell efficiency, thermal sensors | Golden-brown brittle crystals with faint hum | Desert or Solar-Facing Planets (Sector-Limited) | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/NiobiumOre/NiobiumOre_Icon.png?raw=true" width="50"/> | **Niobium**      | Nb     | Superconducting magnets, mag-lev systems | Iridescent dark gray metal with blue sheen | Asteroid Belts (Sector-Limited) | 0% |
@@ -172,6 +172,28 @@ These ores retain their original properties but are now **rarer in distribution*
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/IlmeniteOre/IlmeniteOre_Icon.png?raw=true" width="50"/> | **Ilmenite**     | Ilm    | Titanium dioxide for coatings, paints | Black magnetic sand or granules | Lunar Regolith Worlds (Sector-Limited) | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/GalliumOre/GalliumOre_Icon.png?raw=true" width="50"/> | **Gallium**      | Ga     | Thermal paste, liquid-cooled circuits | Silvery metal (stored in sealed capsules) | Warm Desert Worlds (Sector-Limited) | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Rare/SeleniumOre/SeleniumOre_Icon.png?raw=true" width="50"/> | **Selenium**     | Se     | Photoelectric cells, solar boosters | Red-gray crystalline powder | Solar-Facing Hemispheres (Sector-Limited) | 0% |
+
+---
+
+## 🔹 Rare Purified Ores
+
+These are the purified versions of rare ores in ASEE².  
+Purification separates the raw rock from its internal ore, producing **purified nuggets, chunks, crystals, flakes, or shards** and generating slag as a byproduct. Rare purified ores have higher value indices due to their sector-exclusive nature.
+
+| Icon | Purified Ore name | Source Ore | Description | Value Index | Progress |
+|------|-------------------|------------|-------------|--------------|----------|
+| <img src="" width="50"/> | **Purified Uranium Chunk** | Uranium | Dark green/black radioactive chunks with metallic luster and faint glow | 2.5 | 0% |
+| <img src="" width="50"/> | **Purified Platinum Nugget** | Platinum | Soft grey noble metal fragments with smooth, lustrous surface | 2.8 | 0% |
+| <img src="" width="50"/> | **Purified Rhenium Chunk** | Rhenium | Mirror-like silvery metallic chunks that reflect surroundings with high polish | 3.0 | 0% |
+| <img src="" width="50"/> | **Purified Hafnium Chunk** | Hafnium | Obsidian-black chunks with red internal glow and dense, heavy appearance | 2.9 | 0% |
+| <img src="" width="50"/> | **Purified Tellurium Crystal** | Tellurium | Golden-brown brittle crystals with faint hum and glassy, translucent structure | 2.7 | 0% |
+| <img src="" width="50"/> | **Purified Niobium Chunk** | Niobium | Iridescent dark gray metallic chunks with blue sheen and reflective surface | 2.8 | 0% |
+| <img src="" width="50"/> | **Purified Zircon Crystal** | Zircon | Translucent golden-brown crystals with gem-like clarity and glassy appearance | 2.6 | 0% |
+| <img src="" width="50"/> | **Purified Vanadinite Crystal** | Vanadinite | Hexagonal red-orange crystals with geometric structure and bright coloration | 2.7 | 0% |
+| <img src="" width="50"/> | **Purified Barite Pebble** | Barite | Heavy white chalky pebbles with dense, matte mineral appearance | 2.4 | 0% |
+| <img src="" width="50"/> | **Purified Ilmenite Shard** | Ilmenite | Black magnetic sand-like shards or granules with metallic luster | 2.6 | 0% |
+| <img src="" width="50"/> | **Purified Gallium Flake** | Gallium | Silvery metallic flakes with soft, liquid-like appearance when warm | 2.8 | 0% |
+| <img src="" width="50"/> | **Purified Selenium Crystal** | Selenium | Red-gray crystalline powder with brittle, glassy fragments | 2.7 | 0% |
 
 ---
 
@@ -198,6 +220,26 @@ Exotic ores spawn exclusively in **Tier 5–6 environments**, where extreme haza
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Exotic/CorrostoneOre/CorrostoneOre_Icon.png?raw=true" width="50"/> | **Corrostone**          | CS     | Acid-resistant plating, self-repairing blocks | Greenish-black rock with bubbling acid pockets | Acid Storm World (Tier 6) | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Exotic/DarkMatterOre/DarkMatterOre_Icon.png?raw=true" width="50"/> | **Dark Matter**         | DM     | Gravity manipulation, inertial dampeners | Invisible mass with visible spacetime distortion; detected via scanner only | Black Hole Proximity World (Tier 6) | 0% |
 | <img src="https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/blob/main/Assets/Items/Ores/Exotic/AntimatterOre/AntimatterOre_Icon.png?raw=true" width="50"/> | **Antimatter**          | AM     | Ultimate energy source, matter annihilation reactors | Contained in magnetic stasis field; emits violet Cherenkov glow | Artificial Containment Planet (Tier 6) | 0% |
+
+---
+
+## 🔹 Exotic Purified Ores
+
+These are the purified versions of exotic ores in ASEE².  
+Purification of exotic ores requires advanced purification systems and produces **purified fragments, cores, essences, or stabilized forms** of these unique materials. Exotic purified ores have the highest value indices due to their one-per-universe rarity and critical role in endgame technologies.
+
+| Icon | Purified Ore name | Source Ore | Description | Value Index | Progress |
+|------|-------------------|------------|-------------|--------------|----------|
+| <img src="" width="50"/> | **Purified Quantum Crystalline Fragment** | Quantum Crystalline | Pulsing blue-purple translucent crystal fragments with light refraction and quantum shimmer | 5.0 | 0% |
+| <img src="" width="50"/> | **Purified Void Metal Core** | Void Metal | Pitch-black, non-reflective cores that create localized light voids and absorb surrounding illumination | 4.8 | 0% |
+| <img src="" width="50"/> | **Purified Aetherium Essence** | Aetherium | Glowing white-gold essence with floating energy motes and ethereal, luminous appearance | 4.5 | 0% |
+| <img src="" width="50"/> | **Purified Chrono-Quartz Fragment** | Chrono-Quartz | Clear crystal fragments with swirling time-like patterns and visual flickering effects | 4.9 | 0% |
+| <img src="" width="50"/> | **Purified Bio-Catalytic Slime Concentrate** | Bio-Catalytic Slime | Gelatinous green-black concentrated mass that oozes and displays visible tendril growth | 4.6 | 0% |
+| <img src="" width="50"/> | **Purified Plasma Ash Dust** | Plasma Ash | Glowing red-orange dust particles that swirl mid-air and emit visible heat distortion | 4.7 | 0% |
+| <img src="" width="50"/> | **Purified Frost Core Crystal** | Frost Core | Ice-blue crystal fragments with spreading frost patterns and crystalline structure | 4.5 | 0% |
+| <img src="" width="50"/> | **Purified Corrostone Fragment** | Corrostone | Greenish-black rock fragments with bubbling acid pockets and corroded surface texture | 4.6 | 0% |
+| <img src="" width="50"/> | **Purified Dark Matter Containment** | Dark Matter | Invisible mass containment units with visible spacetime distortion and gravitational lensing effects | 5.2 | 0% |
+| <img src="" width="50"/> | **Purified Antimatter Containment** | Antimatter | Magnetic stasis-contained matter with violet Cherenkov glow and contained energy field appearance | 5.5 | 0% |
 
 ---
 

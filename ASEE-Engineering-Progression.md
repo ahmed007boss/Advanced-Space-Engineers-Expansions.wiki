@@ -43,12 +43,13 @@ The earliest stage of development. Engineers operate with extremely limited infr
    - Early base beacons  
    - Low-power antennas  
 
-- **Early Tier‑1 Production Blocks**  
-   - Crusher  
-   - Refinery  
-   - Basic Purifier (Ore Separator)  
-   - Manual Mixer  
-   - Hand‑Wired Fabricator  
+- 🏭 **Foundational Production Systems**  
+  - **Crusher**  
+  - **Refinery**  
+  - **Basic Purifier (Ore Separator)**  
+  - **Manual Mixer**  
+  - **Hand‑Wired Fabricator**  
+  - **Compressor, Ceramics Furnace, Cement Kiln, Auto-Loom**, and other basic production blocks available
 
 ### Player Experience
 Foundational Engineering represents **true survival engineering**.  
@@ -81,7 +82,8 @@ Engineers now gain **freedom of movement within planetary atmospheres**, enablin
    - **Solid-fuel propulsion** usable on surface grids and for short low-orbit hops  
 
 - **Metalworking & Material Science**  
-   - Stronger metal alloys and reinforced structural blocks  
+  - **Alloy formation** becomes available—players can now create stronger metal alloys using Smelters, Mixers, and Refiners
+  - Reinforced structural blocks made from alloyed materials
 
 - **Early Automation & Production**  
    - Conveyor-driven production loops  
@@ -93,10 +95,13 @@ Engineers now gain **freedom of movement within planetary atmospheres**, enablin
    - Atmospheric environmental data collectors  
 
 - **Explosive Weapon Technologies**  
-   - **Unguided rockets** for offense/defense  
-   - **Basic heat-seeking missiles** with simple stabilization  
-   - **Chemical explosives** for mining charges and breaching  
-   - Small warheads with fragmentation casings  
+  - **Unguided rockets** for offense/defense  
+  - **Basic heat-seeking missiles** with simple stabilization  
+  - **Chemical explosives** for mining charges and breaching  
+  - Small warheads with fragmentation casings  
+
+- 🏭 **Enhanced Production & Automation**  
+  - **Smelter, Blast Refinery, Purifier, Assembler, Wire Drawer, Plate Stamp**, and other Tier 2 production blocks available
 
 ### Player Experience
 Exoflight Engineering massively expands **mobility and exploration**.  
@@ -157,8 +162,11 @@ This stage marks the transition from small-scale engineering to **planetary-scal
    - Industrial-scale ammunition production lines  
 
 - 🔭 **Expanded Sensors & Communication**
-   - Medium-range radar with velocity/altitude tracking  
-   - High-bandwidth antennas for long-distance communication  
+  - Medium-range radar with velocity/altitude tracking  
+  - High-bandwidth antennas for long-distance communication  
+
+- 🏭 **Industrial-Scale Production Systems**  
+  - **Industrial Refinery, Arc Furnace, Industrial Assembler, Bitumen Extractor, Oil Cracker, Polymer Processor**, and other Tier 3 production blocks available
 
 ### Player Experience
 Tier 3 transforms engineering from **craftsmanship to industry**.  
@@ -218,10 +226,12 @@ This stage represents the shift from **planetary industry** to **system‑scale 
 
 
 - ☢️ **Nuclear-Class Weaponry**
-   - Controlled nuclear warheads with stable primaries for tactical or industrial use.  
-   - High-yield demolition charges for asteroid mining or breaching hardened structures.  
-   - Enhanced missile guidance using microelectronics and atomic-scale sensors.
+  - Controlled nuclear warheads with stable primaries for tactical or industrial use.  
+  - High-yield demolition charges for asteroid mining or breaching hardened structures.  
+  - Enhanced missile guidance using microelectronics and atomic-scale sensors.
 
+- 🏭 **Atomic-Precision Production Systems**  
+  - **Laser Refiner, Nuclear Forge, Microelectronics Laser Printer, Atomic‑precision Fabricator, Laser Ceramizer**, and other Tier 4 production blocks available
 
 ### Player Experience
 Tier 4 is a massive shift in gameplay:  
@@ -275,9 +285,92 @@ At Tier 5, engineers advance into **frontier physics, nanoscale manipulation, an
   - Basic artificial gravity generators  
   - Advanced environmental stabilization for life-support and sensitive industrial operations  
 
+- 🏭 **Nanoscale & Plasma Production Systems**  
+  - **Molecular Refiner, Fusion Smelter, Self-Assembling Constructor, Gravity Compactor, Plasma Extraction Unit**, and other Tier 5 production blocks available
+
 ### Player Experience
 Continuum Engineering pushes the **limits of player capability**:  
 - Grids operate with **basic self-repairing autonomy**, restoring minor damage using only energy  
 - Players can traverse interplanetary and early interstellar distances  
 - Nano and plasma technologies allow **extreme industrial efficiency**, precision construction, and high-energy combat  
 - Fusion and plasma power systems enable previously impossible constructions, high-energy weaponry, and advanced mobile grids  
+
+---
+
+## 🔹 Tier 6: Interstellar Engineering
+
+The pinnacle of engineering capability. Engineers now master **quantum-scale energy manipulation, exotic matter, and interstellar systems**, enabling unprecedented exploration and manipulation of the cosmos. This stage represents the ultimate fusion of theoretical physics and practical engineering.
+
+### Key Capabilities
+- **Quantum and exotic matter processing** using Quantum Refineries and advanced material synthesis
+- **Ultra-efficient FTL travel** with exotic warp-capable drives and singularity-based engines
+- **Interstellar vehicle construction** and navigation across vast cosmic distances
+- **Exotic energy generation** through antimatter reactors, and dark energy manipulators
+- **Advanced gravity control** with spherical gravity generators
+- **Exotic weapon systems** including antimatter weapons, dark matter weapons, and massive rail guns
+- **Black hole and singularity technologies** for power generation and propulsion
+- **Living metal and quantum material synthesis** for self-adapting structures
+
+### Technological Breakthroughs
+
+- ⚛️ **Quantum & Exotic Energy Systems**
+  - **Quantum generators** harnessing quantum fluctuations for near-limitless power
+  - **Antimatter reactors** providing extreme energy density through matter-antimatter annihilation
+  - **Dark energy manipulators** extracting power from the fabric of spacetime itself
+  - **Black hole containment systems** for controlled singularity-based power generation
+
+- 🌌 **Advanced Interstellar Propulsion**
+  - **Exotic warp-capable FTL drives** with dramatically improved efficiency and reduced cooldown
+  - **Singularity-based engines** using controlled gravitational singularities for propulsion
+  - **Interstellar navigation systems** enabling safe travel to extremely distant locations
+  - **Quantum tunneling drives** for near-instantaneous short-range jumps
+
+- 🏭 **Quantum Production & Material Synthesis**
+  - **Quantum Refineries** processing exotic ores and matter at quantum scales
+  - **Quantum Fabricators** constructing components with perfect precision
+  - **Living metal synthesis** creating self-repairing, adaptive materials
+  - **Quantum material synthesis** producing exotic alloys and quantum processors
+  - **Antimatter containment systems** for safe storage and handling
+
+- 🪐 **Gravity & Spacetime Manipulation**
+  - **Spherical gravity generators** creating gravity fields in all directions
+  - **Gravitational lensing systems** for enhanced sensors and communication
+  - **Dark matter manipulation** for exotic shielding and propulsion
+  - **Singularity containment fields** for controlled gravitational effects
+
+- 🔫 **Exotic Weapons & Defense Systems**
+  - **Antimatter weapons** delivering devastating matter-antimatter annihilation payloads
+  - **Dark matter weapons** utilizing exotic matter for unique damage profiles
+  - **Massive rail guns** firing projectiles at relativistic speeds
+  - **Singularity projectors** creating temporary gravitational anomalies
+  - **Quantum disruption fields** for advanced electronic warfare
+
+- 🛠️ **Exotic Tools & Industrial Equipment**
+  - **Quantum drills** extracting resources at molecular precision
+  - **Singularity welders** using gravitational forces for construction
+  - **Dark matter sensors** detecting exotic matter and spatial anomalies
+  - **Quantum assemblers** for rapid, precise component construction
+
+- 🧬 **Singularity & Black Hole Technologies**
+  - **Black hole generators** creating controlled micro-singularities for power and propulsion
+  - **Singularity cores** as ultra-dense energy storage and processing units
+  - **Event horizon containment** for safe manipulation of gravitational singularities
+  - **Hawking radiation harvesters** extracting energy from evaporating black holes
+
+- 🏭 **Quantum & Exotic Matter Production Systems**  
+  - **Ultra-Precise Refiner, Exortic Matter Crucible, Living Metal Synthesizer, Subatomic Circuit Assembler, Spacetime Tunnel Extruder**, and other Tier 6 production blocks available
+
+### Player Experience
+Interstellar Engineering represents **ultimate mastery of engineering**:  
+- Players can explore and manipulate the cosmos with unprecedented capabilities, reaching extremely far locations easily
+- Quantum and exotic technologies enable construction of previously impossible structures and systems
+- Interstellar travel becomes routine, with efficient FTL drives making distant systems accessible
+- Exotic weapons and defenses provide overwhelming tactical advantages
+- Black hole and singularity technologies unlock the final frontiers of physics-based engineering
+- Living metal and quantum materials create self-adapting, nearly indestructible grids
+
+> Represents ultimate mastery of engineering, enabling players to explore, manipulate, and exploit the cosmos with unprecedented capabilities and reach extremely far locations easily.
+
+---
+
+Each stage builds upon the previous, gradually expanding the engineer's **mobility, industrial capacity, and technological sophistication**, ensuring ASEE² offers **long-term goals and meaningful progression** from planetary survival to interstellar mastery.
