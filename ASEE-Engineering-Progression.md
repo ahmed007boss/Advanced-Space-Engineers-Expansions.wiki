@@ -223,8 +223,6 @@ This stage represents the shift from **planetary industry** to **system‑scale 
    - Enhanced missile guidance using microelectronics and atomic-scale sensors.
 
 
----
-
 ### Player Experience
 Tier 4 is a massive shift in gameplay:  
    - Grids become **lighter, faster, and more powerful**, ending reliance on atmospheric or chemical propulsion.   
