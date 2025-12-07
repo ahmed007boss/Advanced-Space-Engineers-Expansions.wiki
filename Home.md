@@ -12,7 +12,7 @@ ASEE² transforms Space Engineers into a deeper, more strategic experience by in
 - **Six engineering progression tiers** from foundational survival to quantum-level technology
 - **Advanced environmental systems** with 6-tier planetary hazard ratings and specialized survival equipment
 - **Complex industrial chains** with 40+ new components and multi-stage production processes
-- **Tiered production machines** across 6 technological stages
+- **Tiered production blocks** across 6 technological stages
 - **Planetary engineering** through terraforming and xenoforming
 - **Advanced contracts and research** tied to specific locations and environmental conditions
 
@@ -26,7 +26,7 @@ ASEE² transforms Space Engineers into a deeper, more strategic experience by in
 
 | Document | Description |
 |----------|-------------|
-| [**🔧 What ASEE² Expands**](🔧-What-ASEE²-Expands) | Comprehensive overview of all major systems: ores, industrialization, environmental systems, survivability, contracts, research, and planetary engineering |
+| [**🔧 What ASEE² Expands**](What-ASEE-Expands) | Comprehensive overview of all major systems: ores, industrialization, environmental systems, survivability, contracts, research, and planetary engineering |
 
 ---
 
@@ -44,7 +44,7 @@ ASEE² transforms Space Engineers into a deeper, more strategic experience by in
 | Document | Description |
 |----------|-------------|
 | [**ASEE Engineering Progression**](ASEE-Engineering-Progression) | Six-tier technological advancement system:<br/>• **Tier 1: Foundational Engineering** — Basic survival and manual manufacturing<br/>• **Tier 2: Exoflight Engineering** — Atmospheric flight and early automation<br/>• **Tier 3: Industrial Engineering** — Mass production and liquid fuel systems<br/>• **Tier 4: Atomic Engineering** — Nuclear power, ion propulsion, laser technology<br/>• **Tier 5: Continuum Engineering** — Nanotechnology, fusion reactors, FTL drives<br/>• **Tier 6: Interstellar Engineering** — Quantum-scale energy, exotic matter, and interstellar systems |
-| [**ASEE Production Blocks**](ASEE-Production-Blocks) | Complete guide to all production machines:<br/>• **Machine Types** — Refiners, Smelters, Purifiers, Crushers, Fabricators, Assemblers, and 15+ specialized machines<br/>• **Tiered Progression** — Each machine type has 6 tiers (Tier 1–6) representing technological advancement<br/>• **Production Chains** — How machines work together to process ores into components |
+| [**ASEE Production Blocks**](ASEE-Production-Blocks) | Complete guide to all production blocks:<br/>• **Production Block Types** — Refiners, Smelters, Purifiers, Crushers, Fabricators, Assemblers, and 15+ specialized production blocks<br/>• **Tiered Progression** — Each production block type has 6 tiers (Tier 1–6) representing technological advancement<br/>• **Production Chains** — How production blocks work together to process ores into components |
 
 ---
 
@@ -52,13 +52,13 @@ ASEE² transforms Space Engineers into a deeper, more strategic experience by in
 
 | Document | Description |
 |----------|-------------|
-| [**Cost Index**](Cost-index) | Economic balancing system:<br/>• **Input Cost** — Material rarity and extraction difficulty<br/>• **Processing Cost** — Machine tier, time, and power requirements<br/>• **Balancing Principles** — How costs ensure fair progression and meaningful resource scarcity |
+| [**Cost Index**](Cost-index) | Economic balancing system:<br/>• **Input Cost** — Material rarity and extraction difficulty<br/>• **Processing Cost** — Production block tier, time, and power requirements<br/>• **Balancing Principles** — How costs ensure fair progression and meaningful resource scarcity |
 
 ---
 
 ### 🔮 Future Systems
 
-The following systems are planned and described in detail in [**What ASEE² Expands**](🔧-What-ASEE²-Expands):
+The following systems are planned and described in detail in [**What ASEE² Expands**](What-ASEE-Expands):
 
 - **Advanced Planet and Space Environmental Systems** — 6-tier hazard ratings with strategic risk/reward
 - **Advanced Survivability Systems** — Modular suits, grid-based protection, environment-adapted blocks
@@ -72,10 +72,10 @@ The following systems are planned and described in detail in [**What ASEE² Expa
 
 ### **I want to understand...**
 
-- **...the overall vision** → [What ASEE² Expands](🔧-What-ASEE²-Expands)
+- **...the overall vision** → [What ASEE² Expands](What-ASEE-Expands)
 - **...what ores exist and where to find them** → [ASEE Ores](ASEE-Ores)
 - **...how to craft components** → [ASEE Components](ASEE-Components)
-- **...what machines I can build** → [ASEE Production Blocks](ASEE-Production-Blocks)
+- **...what production blocks I can build** → [ASEE Production Blocks](ASEE-Production-Blocks)
 - **...how technology progression works** → [ASEE Engineering Progression](ASEE-Engineering-Progression)
 - **...how the economy is balanced** → [Cost Index](Cost-index)
 
@@ -89,7 +89,7 @@ The following systems are planned and described in detail in [**What ASEE² Expa
 | ASEE Ores | 🚧 In Progress | ~60% (Common/Uncommon/Rare/Exotic cataloged) |
 | ASEE Components | 🚧 In Progress | ~30% (Common Refined Components documented) |
 | ASEE Engineering Progression | ✅ Complete | 100% (Tiers 1–6 documented) |
-| ASEE Production Blocks | ✅ Complete | 100% (All machine types and tiers listed) |
+| ASEE Production Blocks | ✅ Complete | 100% (All production block types and tiers listed) |
 | Cost Index | ✅ Complete | 100% |
 
 ---

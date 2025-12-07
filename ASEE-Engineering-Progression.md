@@ -101,7 +101,7 @@ Engineers now gain **freedom of movement within planetary atmospheres**, enablin
   - Small warheads with fragmentation casings  
 
 - 🏭 **Enhanced Production & Automation**  
-  - **Smelter, Blast Refinery, Purifier, Assembler, Wire Drawer, Plate Stamp**, and other Tier 2 production blocks available
+  - **Smelter, Blast Refinery, Purifier, Assembler, Wire Drawer, Plate Stamp**, and other production blocks available
 
 ### Player Experience
 Exoflight Engineering massively expands **mobility and exploration**.  
@@ -166,7 +166,7 @@ This stage marks the transition from small-scale engineering to **planetary-scal
   - High-bandwidth antennas for long-distance communication  
 
 - 🏭 **Industrial-Scale Production Systems**  
-  - **Industrial Refinery, Arc Furnace, Industrial Assembler, Bitumen Extractor, Oil Cracker, Polymer Processor**, and other Tier 3 production blocks available
+  - **Industrial Refinery, Arc Furnace, Industrial Assembler, Bitumen Extractor, Oil Cracker, Polymer Processor**, and other production blocks available
 
 ### Player Experience
 Tier 3 transforms engineering from **craftsmanship to industry**.  
@@ -231,7 +231,7 @@ This stage represents the shift from **planetary industry** to **system‑scale 
   - Enhanced missile guidance using microelectronics and atomic-scale sensors.
 
 - 🏭 **Atomic-Precision Production Systems**  
-  - **Laser Refiner, Nuclear Forge, Microelectronics Laser Printer, Atomic‑precision Fabricator, Laser Ceramizer**, and other Tier 4 production blocks available
+  - **Laser Refiner, Nuclear Forge, Microelectronics Laser Printer, Atomic‑precision Fabricator, Laser Ceramizer**, and other production blocks available
 
 ### Player Experience
 Tier 4 is a massive shift in gameplay:  
@@ -286,7 +286,7 @@ At Tier 5, engineers advance into **frontier physics, nanoscale manipulation, an
   - Advanced environmental stabilization for life-support and sensitive industrial operations  
 
 - 🏭 **Nanoscale & Plasma Production Systems**  
-  - **Molecular Refiner, Fusion Smelter, Self-Assembling Constructor, Gravity Compactor, Plasma Extraction Unit**, and other Tier 5 production blocks available
+  - **Molecular Refiner, Fusion Smelter, Self-Assembling Constructor, Gravity Compactor, Plasma Extraction Unit**, and other production blocks available
 
 ### Player Experience
 Continuum Engineering pushes the **limits of player capability**:  
@@ -358,7 +358,7 @@ The pinnacle of engineering capability. Engineers now master **quantum-scale ene
   - **Hawking radiation harvesters** extracting energy from evaporating black holes
 
 - 🏭 **Quantum & Exotic Matter Production Systems**  
-  - **Ultra-Precise Refiner, Exortic Matter Crucible, Living Metal Synthesizer, Subatomic Circuit Assembler, Spacetime Tunnel Extruder**, and other Tier 6 production blocks available
+  - **Ultra-Precise Refiner, Exotic Matter Crucible, Living Metal Synthesizer, Subatomic Circuit Assembler, Spacetime Tunnel Extruder**, and other production blocks available
 
 ### Player Experience
 Interstellar Engineering represents **ultimate mastery of engineering**:  

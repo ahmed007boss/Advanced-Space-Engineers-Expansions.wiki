@@ -1,7 +1,7 @@
 ## 🔧 What Are Components?
 
 Components are the fundamental industrial products used throughout ASEE².  
-They are required for **constructing blocks, fueling functional blocks , input for productive blocks and trade/missions commodities**.
+They are required for **constructing blocks, fueling functional blocks, input for production blocks, and trade/missions commodities**.
 
 A component represents a **processed resource** — created through refinement, alloying, chemistry, or advanced fabrication.  
 As the player progresses, they unlock increasingly specialized components used to build more powerful grids, tools, and late-game systems.

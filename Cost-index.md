@@ -1,6 +1,6 @@
 
 The **Cost Index** is a key metric in ASEE² used to balance crafting, refining, and industrial progression.  
-It represents the **relative economic weight** of ores and components, taking into account resource availability, processing complexity, and machine requirements.
+It represents the **relative economic weight** of ores and components, taking into account resource availability, processing complexity, and production block requirements.
 
 ---
 
@@ -44,10 +44,10 @@ The **Cost Index** is composed of two separate parts:
 ---
 
 ### 2️⃣ Processing Cost
-- Determined by the **machine(s) used in the blueprint**:
-  - **Machine Tier:** Higher-tier machines cost more to operate.  
+- Determined by the **production block(s) used in the blueprint**:
+  - **Production Block Tier:** Higher-tier production blocks cost more to operate.  
   - **Processing Time:** Longer processing adds cost.  
-  - **Power Consumption:** High-power machines increase cost.
+  - **Power Consumption:** High-power production blocks increase cost.
 - **Processing cost is smaller** than input cost, ensuring the main driver is material difficulty.
 
 **Example: Steel Ingot**
