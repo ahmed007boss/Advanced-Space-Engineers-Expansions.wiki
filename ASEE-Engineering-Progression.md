@@ -165,3 +165,73 @@ Tier 3 transforms engineering from **craftsmanship to industry**.
 Players build enormous drilling rigs, fully automated production grids, drone fleets, heavy artillery defenses, and liquid-fuel vehicles. Everything becomes bigger, faster, more powerful, and more automated. This tier forms the foundation for **interplanetary logistics** and high-energy science in Tier 4.
 
 ---
+## 🔹 Tier 4: Atomic Engineering
+
+Tier 4 marks humanity’s leap into **atomic-scale energy manipulation, precision fabrication, and high‑energy propulsion**.  
+Engineers unlock technologies that operate at the limits of matter—enabling breakthroughs in power generation, computing, propulsion, manufacturing, and weapons.
+
+This stage represents the shift from **planetary industry** to **system‑scale engineering**, where grids become faster, lighter, smarter, and powered by near‑limitless atomic energy.
+
+---
+
+### Key Capabilities
+- High‑output **nuclear reactors** and atomic‑scale energy systems.  
+- **Ion propulsion** enabling efficient vacuum and interplanetary travel.  
+- **Laser technologies** across drilling, communication, sensing, and weaponry.  
+- Microelectronics fabrication: processors, sensors, guidance units.  
+- Atomic‑precision material refinement: rare isotopes, enriched metals, exotic alloys.  
+- High‑radiation hardened components for extreme environments.  
+- Nuclear-class weapons: controlled warheads, radiation emitters, precision tactical devices.  
+
+---
+
+### Technological Breakthroughs
+
+- ⚛️ **Atomic Power & Nuclear Processing**
+   - Atomic refineries capable of processing radioactive ores into **reactor-grade isotopes**.  
+   - Controlled‑reaction **nuclear reactors** with massive, stable output for large grids.  
+   - Advanced shielding and radiation-damping blocks for crewed grids.  
+   - Atomic smelters enabling **isotopic purification**, fission‑ready materials, and enriched fuels.  
+
+- 💨 **Ion Propulsion & Electromagnetic Systems**
+   - **Ion thrusters** providing ultra‑efficient vacuum propulsion.  
+   - Ionized propellant injectors and magnetic containment chambers.  
+   - High-vacuum flight systems for ultra‑long‑range interplanetary travel.
+
+- 🔬 **Microelectronics & Precision Fabrication**
+   - Microelectronics Laser Printer
+   - Atomic‑precision fabrication enabling construction of compact yet powerful control units.  
+   - Radiation-hardened materials for radiation protection.  
+
+
+- 🔥 **High‑Tech Materials & Exotic Alloys**
+   - Chemical refineries synthesizing **hyper‑alloys, superconductors, and nano‑composites**.  
+   - Temperature‑resistant components for nuclear reactors and high‑energy weapons.  
+   - Specialized components for ion engines, energy weapons, and atomic reactors.
+
+- 🔫 **Energy Weapons & Laser Tools**
+   - **Laser drills** for precision cutting of dense or materials.  
+   - Directed‑beam **laser communication antennas** for secure interplanetary communication.  
+   - High‑power **laser turrets** as first-generation energy weapons.  
+   - Early **radiation-based weapons**: particle emitters, neutron pulse devices.  
+   - Capacitor banks and high‑energy conduits for powering beam‑grade weapon systems.
+
+
+- ☢️ **Nuclear-Class Weaponry**
+   - Controlled nuclear warheads with stable primaries for tactical or industrial use.  
+   - High-yield demolition charges for asteroid mining or breaching hardened structures.  
+   - Enhanced missile guidance using microelectronics and atomic-scale sensors.
+
+
+---
+
+### Player Experience
+Tier 4 is a massive shift in gameplay:  
+   - Grids become **lighter, faster, and more powerful**, ending reliance on atmospheric or chemical propulsion.   
+   - Laser weapons introduce **instant-hit combat**, precision mining, and extreme-range communication.  
+   - Microelectronics unlock smarter drones, missiles, and autonomous grids.  
+   - Nuclear systems allow construction of **interplanetary infrastructure**, massive reactors, and high-energy experimental grids.
+
+Atomic Engineering is the gateway to **post‑atomic, continuum‑scale technologies** in Tier 5.
+
+---
