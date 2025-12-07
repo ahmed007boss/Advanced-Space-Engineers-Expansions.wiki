@@ -7,48 +7,48 @@ ASEE² progression is built around **6 engineering stages**, representing the ca
 The earliest stage of development. Engineers operate with extremely limited infrastructure, focusing on **local-area exploration**, **basic extraction**, **manual manufacturing**, and **fundamental research**. Technology at this stage is practical, low-power, and heavily dependent on locally available planetary resources.
 
 ### Key Capabilities
-- Short-distance land exploration  
-- Manual ore extraction  
-- Primitive energy production and basic power storage  
-- Simple structural and mechanical construction  
-- Very limited sensing, scanning, and communication range  
-- Rudimentary survival engineering  
+   - Short-distance land exploration  
+   - Manual ore extraction  
+   - Primitive energy production and basic power storage  
+   - Simple structural and mechanical construction  
+   - Very limited sensing, scanning, and communication range  
+   - Rudimentary survival engineering  
 
 ### Technological Breakthroughs
 
-#### **Basic Metallurgy & Material Handling**  
-- Extraction and smelting of raw ores into first-generation metals  
-- Production of simple structural components  
-- Basic purification methods (heated separation, washing, crushing)
+- **Basic Metallurgy & Material Handling**  
+   - Extraction and smelting of raw ores into first-generation metals  
+   - Production of simple structural components  
+   - Basic purification methods (heated separation, washing, crushing)
 
-#### **Early Mechanical Engineering**  
-- Wheel-based mobility systems  
-- Manual or low-power actuators (winches, pistons, simple hinges)  
+- **Early Mechanical Engineering**  
+   - Wheel-based mobility systems  
+   - Manual or low-power actuators (winches, pistons, simple hinges)  
 
-#### **Primitive Energy Production**  
-- **Low-output renewable generators** (solar panels, wind spinners)  
-- **Coal and biomass burners** for emergency or portable power  
-- **Disposable single-use chemical batteries** for low consumption grids  
+- **Primitive Energy Production**  
+   - **Low-output renewable generators** (solar panels, wind spinners)  
+   - **Coal and biomass burners** for emergency or portable power  
+   - **Disposable single-use chemical batteries** for low consumption grids  
 
-#### **Basic Scanner & Sensor Systems**  
-- Short-range ore scanners  
-- Simple atmospheric probes (temperature, pressure, oxygen detection)  
+- **Basic Scanner & Sensor Systems**  
+   - Short-range ore scanners  
+   - Simple atmospheric probes (temperature, pressure, oxygen detection)  
 
-#### **Primitive Weapons & Defenses**  
-- **Basic ballistic firearms** and tools for personal and grid defense  
-- Low-tier ammunition crafted from raw materials  
-- Basic armor plating and structural reinforcement  
+- **Primitive Weapons & Defenses**  
+   - **Basic ballistic firearms** and tools for personal and grid defense  
+   - Low-tier ammunition crafted from raw materials  
+   - Basic armor plating and structural reinforcement  
 
-#### **Very Short-Range Communication Devices**  
-- Early base beacons  
-- Low-power antennas  
+- **Very Short-Range Communication Devices**  
+   - Early base beacons  
+   - Low-power antennas  
 
-#### **Early Tier‑1 Production Blocks**  
-- Crusher  
-- Refinery  
-- Basic Purifier (Ore Separator)  
-- Manual Mixer  
-- Hand‑Wired Fabricator  
+- **Early Tier‑1 Production Blocks**  
+   - Crusher  
+   - Refinery  
+   - Basic Purifier (Ore Separator)  
+   - Manual Mixer  
+   - Hand‑Wired Fabricator  
 
 ### Player Experience
 Foundational Engineering represents **true survival engineering**.  
@@ -61,42 +61,42 @@ Players rely entirely on nearby resources. Machines are slow, inefficient, and r
 Engineers now gain **freedom of movement within planetary atmospheres**, enabling access to previously unreachable locations and resources. This stage emphasizes mobility, early flight, and improved industrial capabilities while still relying on planet-bound power systems.
 
 ### Key Capabilities
-- Medium-range exploration using **wheeled and flying grids**  
-- Operation of **atmospheric thrusters** and aerodynamic flight systems  
-- Access to remote resources and elevated terrain  
-- Early automation with **conveyor-based production lines**  
-- Extended sensing, scanning, and environmental monitoring  
-- Improved energy storage and management  
-- Longer-range communication and early remote operation  
+   - Medium-range exploration using **wheeled and flying grids**  
+   - Operation of **atmospheric thrusters** and aerodynamic flight systems  
+   - Access to remote resources and elevated terrain  
+   - Early automation with **conveyor-based production lines**  
+   - Extended sensing, scanning, and environmental monitoring  
+   - Improved energy storage and management  
+   - Longer-range communication and early remote operation  
 
 ### Technological Breakthroughs
 
-#### **Advanced Energy Systems**  
-- Improved renewable energy generation (enhanced solar, wind)  
-- **Rechargeable batteries** for vehicles and production blocks  
+- **Advanced Energy Systems**  
+   - Improved renewable energy generation (enhanced solar, wind)  
+   - **Rechargeable batteries** for vehicles and production blocks  
 
-#### **Atmospheric Flight & Mobility**  
-- **Atmospheric thrusters** for flight-capable grids  
-- Basic aerodynamic shaping for aircraft and drones  
-- **Solid-fuel propulsion** usable on surface grids and for short low-orbit hops  
+- **Atmospheric Flight & Mobility**  
+   - **Atmospheric thrusters** for flight-capable grids  
+   - Basic aerodynamic shaping for aircraft and drones  
+   - **Solid-fuel propulsion** usable on surface grids and for short low-orbit hops  
 
-#### **Metalworking & Material Science**  
-- Stronger metal alloys and reinforced structural blocks  
+- **Metalworking & Material Science**  
+   - Stronger metal alloys and reinforced structural blocks  
 
-#### **Early Automation & Production**  
-- Conveyor-driven production loops  
-- Basic automated assemblers and material handling  
+- **Early Automation & Production**  
+   - Conveyor-driven production loops  
+   - Basic automated assemblers and material handling  
 
-#### **Enhanced Sensors & Communication**  
-- Cameras and remote-control blocks  
-- Mid-range communication arrays  
-- Atmospheric environmental data collectors  
+- **Enhanced Sensors & Communication**  
+   - Cameras and remote-control blocks  
+   - Mid-range communication arrays  
+   - Atmospheric environmental data collectors  
 
-#### **Explosive Weapon Technologies**  
-- **Unguided rockets** for offense/defense  
-- **Basic heat-seeking missiles** with simple stabilization  
-- **Chemical explosives** for mining charges and breaching  
-- Small warheads with fragmentation casings  
+- **Explosive Weapon Technologies**  
+   - **Unguided rockets** for offense/defense  
+   - **Basic heat-seeking missiles** with simple stabilization  
+   - **Chemical explosives** for mining charges and breaching  
+   - Small warheads with fragmentation casings  
 
 ### Player Experience
 Exoflight Engineering massively expands **mobility and exploration**.  
@@ -109,56 +109,56 @@ Players can fly across continents, reach remote resource zones, and establish ea
 This stage marks the transition from small-scale engineering to **planetary-scale industry**. Engineers can mass-produce components, run large automated factories, and operate heavy-duty grids. Computing arrives as a core technology, enabling early autonomy, smarter logistics, and advanced targeting systems.
 
 ### Key Capabilities
-- True **mass production** of materials, components, and ammunition  
-- Large-scale extraction with **industrial drills and mining rigs**  
-- Fully automated multi-block refinery systems  
-- Early computing units powering logic systems and **basic autonomous grids**  
-- Heavy weapons: **artillery, large rockets, cluster warheads**  
-- Extraction of hydrocarbons from Bituminous Shale for **liquid fuel**  
-- Heavy rovers, hover platforms, large grids, and early mech frameworks  
-- High-capacity **liquid batteries** and improved electrical infrastructure  
+   - True **mass production** of materials, components, and ammunition  
+   - Large-scale extraction with **industrial drills and mining rigs**  
+   - Fully automated multi-block refinery systems  
+   - Early computing units powering logic systems and **basic autonomous grids**  
+   - Heavy weapons: **artillery, large rockets, cluster warheads**  
+   - Extraction of hydrocarbons from Bituminous Shale for **liquid fuel**  
+   - Heavy rovers, hover platforms, large grids, and early mech frameworks  
+   - High-capacity **liquid batteries** and improved electrical infrastructure  
 
 ### Technological Breakthroughs
 
-#### 🏭 **Mass Production & Heavy Automation**
-- Full conveyor-integrated industrial mechafactories  
-- Multi-stage refineries with catalytic conversion and high-yield separation  
-- Auto-sorting, auto-crafting, and large storage systems  
-- Conveyor multiplexing for high-throughput logistics  
-- Factory-control terminals and production monitoring interfaces  
-- Batch Mode vs Continuous Mode manufacturing  
+- 🏭 **Mass Production & Heavy Automation**
+   - Full conveyor-integrated industrial mechafactories  
+   - Multi-stage refineries with catalytic conversion and high-yield separation  
+   - Auto-sorting, auto-crafting, and large storage systems  
+   - Conveyor multiplexing for high-throughput logistics  
+   - Factory-control terminals and production monitoring interfaces  
+   - Batch Mode vs Continuous Mode manufacturing  
 
-#### 🖥️ **Computing & Early Autonomy**
-- First-generation computing processors (**Programmable Block**)  
-- **AI Basic Block** enabling first-stage autonomous grid behavior  
+- 🖥️ **Computing & Early Autonomy**
+   - First-generation computing processors (**Programmable Block**)  
+   - **AI Basic Block** enabling first-stage autonomous grid behavior  
 
-#### ⚙️ **Industrial Machines & Heavy Grid Tools**
-- Heavy-duty **Drill Blocks (T2/T3)**, **Grinders (T2/T3)**, **Welders (T2/T3)**  
-- Industrial conveyors and reinforced pipework  
-- Advanced magnetic/mechanical blocks: **Landing Gear**, **Magnetic Plate**, **Merge Block**  
+- ⚙️ **Industrial Machines & Heavy Grid Tools**
+   - Heavy-duty **Drill Blocks (T2/T3)**, **Grinders (T2/T3)**, **Welders (T2/T3)**  
+   - Industrial conveyors and reinforced pipework  
+   - Advanced magnetic/mechanical blocks: **Landing Gear**, **Magnetic Plate**, **Merge Block**  
 
-#### 🔥 **Oil Processing & Liquid Fuel Technology**
-- Hydrocarbon extraction from **Bituminous Shale** (heating, crushing, vapor separation)  
-- Multi-stage fuel processing producing:  
-  - **Standard Combustion Fuel** (atmospheric thrusters)  
-  - **High-Energy Orbital Fuel** (near-space thrusters)  
-- Multi-stage **plastic and polymer** chains for casings, insulation, and composites  
-- **Atmospheric liquid-fuel thrusters** for lift and maneuvering  
-- **Orbital liquid-fuel thrusters** for efficient upper-atmosphere burns  
-- High-efficiency liquid-fuel **generators**  
-- Improved **liquid-electrolyte batteries** with large discharge capacity  
+- 🔥 **Oil Processing & Liquid Fuel Technology**
+   - Hydrocarbon extraction from **Bituminous Shale** (heating, crushing, vapor separation)  
+   - Multi-stage fuel processing producing:  
+     - **Standard Combustion Fuel** (atmospheric thrusters)  
+     - **High-Energy Orbital Fuel** (near-space thrusters)  
+   - Multi-stage **plastic and polymer** chains for casings, insulation, and composites  
+   - **Atmospheric liquid-fuel thrusters** for lift and maneuvering  
+   - **Orbital liquid-fuel thrusters** for efficient upper-atmosphere burns  
+   - High-efficiency liquid-fuel **generators**  
+   - Improved **liquid-electrolyte batteries** with large discharge capacity  
 
-#### 💣 **Heavy Weapons, Rockets & Warheads**
-- Heavy long-range artillery  
-- Large unguided siege rockets  
-- First guided missiles using early processors and inertial stabilizers  
-- Large warheads (shaped charges, cluster bombs, seismic charges)  
-- Early AA rockets with proximity fuses  
-- Industrial-scale ammunition production lines  
+- 💣 **Heavy Weapons, Rockets & Warheads**
+   - Heavy long-range artillery  
+   - Large unguided siege rockets  
+   - First guided missiles using early processors and inertial stabilizers  
+   - Large warheads (shaped charges, cluster bombs, seismic charges)  
+   - Early AA rockets with proximity fuses  
+   - Industrial-scale ammunition production lines  
 
-#### 🔭 **Expanded Sensors & Communication**
-- Medium-range radar with velocity/altitude tracking  
-- High-bandwidth antennas for long-distance communication  
+- 🔭 **Expanded Sensors & Communication**
+   - Medium-range radar with velocity/altitude tracking  
+   - High-bandwidth antennas for long-distance communication  
 
 ### Player Experience
 Tier 3 transforms engineering from **craftsmanship to industry**.  
