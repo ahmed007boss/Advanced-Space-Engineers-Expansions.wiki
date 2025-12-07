@@ -36,13 +36,13 @@ Each machine type has multiple **tiers**, representing technological progression
 
 | Machine Type | Tier 1 | Tier 2 | Tier 3 | Tier 4 | Tier 5 | Tier 6 |
 |--------------|--------|--------|--------|--------|--------|--------|
-| **Refiners** | Refinery | Blast Refinery | Industrial Refinery | Atomic Refiner | Nano Refiner | Quantum Refiner
+| **Refiners** | Refinery | Blast Refinery | Industrial Refinery | Laser Refiner | Nano Refiner | Quantum Refiner
 | **Smelters** | NA | Smelter  | Arc Furnace | Atomic Forge | Nano Forge | Quantum Crucible |
 | **Purifiers** | Ore Separator | Purifier | Industrial Purifier | Super Electro Magnetic Clarifier | Nano Clarifier | Quantum Vacuum Chamber |
 | **Crushers** | Crusher | hydraulic Crusher | Industrial Grinder | Plasma Pulverizer | Nano Pulverizer | Quantum Pulverizer |
 | **Compressors** | Compressor | High-Pressure Compressor | Industrial Press | Ion Compactor | Vacuum Pressurizer | Void Compactor |
 | **Mixers** | Mixer | Turbo Mixer | Industrial Blender | Atomic Mixer | Nano Blender | Quantum Synthesizer |
-| **Fabricators** | Fabricator | Precision Fabricator | Industrial Constructor | Laser Fabricator | Nanorobotics Constructor | Quantum Synthesizer |
+| **Fabricators** | Fabricator | Precision Fabricator | Industrial Constructor | Atomic‑precision Fabricator | Nanorobotics Constructor | Quantum Synthesizer |
 | **Assemblers** | NA | Assembler  | Industrial Assembler | Mechanized Assembler | Nano Robotic Assembler | Quantum Heavy Assembler |
 | **Wire Drawers** | Wire Drawer | Precision Winder | Industrial Wire Loom | Atomic Wire Spooler | Nano Wire Former | Quantum Conductor |
 | **Plate Stamps** | NA | Plate Stamp  | Industrial Stamping | Heavy Hydraulic Press | Plasma Press | Quantum Molder |
