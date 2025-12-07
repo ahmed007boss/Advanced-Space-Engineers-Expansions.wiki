@@ -44,7 +44,7 @@ The **Industrial Index** measures how efficiently production blocks operate on a
 
 Planet values are the fundamental measurements that determine both Unhabitability and Industrial indices. Each value belongs to a **category** and has a specific **measurement name**. Values are modified by players using specialized blocks, and many values interact with each other.
 
-> 📋 **Complete Planet Values Table**: See **[Planet Values](Planet-Values)** for the comprehensive list of all planet values, their measurement units, and their effects on both indices.
+> 📋 **Complete Planet Values Table**: See **[Planet Values](Environment-Calculation)** for the comprehensive list of all planet values, their measurement units, and their effects on both indices.
 
 ### Value Effect Equations
 
@@ -78,7 +78,7 @@ The planet values are organized into the following categories:
 - **Optical** — Visibility and light properties
 - **Acoustic** — Sound propagation and noise
 
-For detailed information on each value, including specific equations and optimal ranges, see the **[Planet Values](Planet-Values)** document.
+For detailed information on each value, including specific equations and optimal ranges, see the **[Planet Values](Environment-Calculation)** document.
 
 ---
 
