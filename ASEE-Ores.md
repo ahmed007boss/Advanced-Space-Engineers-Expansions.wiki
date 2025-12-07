@@ -44,19 +44,20 @@ All Common ores are found on **most planets and moons across all sectors**, ensu
 
 These are the purified versions of some of common ores, Purified using **Purifiers** blocks.  
 
-| Icon | Purified Ore | Source Ore | Tier | Processed At | Description | Value Index | Progress |
-|------|--------------|------------|------|--------------|-------------|-------------|----------|
-|  | **Purified Iron Nugget** | Iron | 1 | Purifiers | Cleaned iron fragments, higher yield for smelting | 1.2 | 0% |
-|  | **Purified Nickel Nugget** | Nickel | 1 | Purifiers | High-purity nickel fragments for batteries and alloys | 1.5 | 0% |
-|  | **Purified Copper Nugget** | Copper | 1 | Purifiers | Clean copper fragments for wiring and electronics | 1.3 | 0% |
-|  | **Purified Cobalt Nugget** | Cobalt | 1 | Purifiers | High-purity cobalt for drill bits and machinery | 1.8 | 0% |
-|  | **Purified Lead Nugget** | Lead | 1 | Purifiers | Clean lead fragments for shielding and ballast | 1.4 | 0% |
-|  | **Purified Zinc Nugget** | Zinc | 1 | Purifiers | Clean zinc fragments for corrosion-resistant plating | 1.5 | 0% |
-|  | **Purified Tin Nugget** | Tin | 1 | Purifiers | High-purity tin fragments for soldering and alloys | 1.4 | 0% |
-|  | **Purified Magnetite Nugget** | Magnetite | 1 | Purifiers | Concentrated magnetic iron fragments | 1.6 | 0% |
-|  | **Purified Silicon Nugget** | Silicon | 1 | Purifiers | Clean silicon fragments, easier to process into wafers or glass | 1.7 | 0% |
-|  | **Purified Sulfur Crystals** | Sulfur | 1 | Purifiers | Clean sulfur crystals for propellants, acids, and batteries | 1.8 | 0% |
-|  | **Purified Mercury Crystals** | Mercury | 1 | Purifiers | Solid purified mercury crystals for high-tech sensors and catalysts | 2.5 | 0% |
+| Icon | Purified Ore | Source Ore | Description | Value Index | Progress |
+|------|--------------|------------|-------------|-------------|----------|
+|  | **Purified Iron Nugget** | Iron | Cleaned iron fragments, higher yield for smelting | 1.2 | 0% |
+|  | **Purified Nickel Nugget** | Nickel | High-purity nickel fragments for batteries and alloys | 1.5 | 0% |
+|  | **Purified Copper Nugget** | Copper | Clean copper fragments for wiring and electronics | 1.3 | 0% |
+|  | **Purified Cobalt Nugget** | Cobalt | High-purity cobalt for drill bits and machinery | 1.8 | 0% |
+|  | **Purified Lead Nugget** | Lead | Clean lead fragments for shielding and ballast | 1.4 | 0% |
+|  | **Purified Zinc Nugget** | Zinc | Clean zinc fragments for corrosion-resistant plating | 1.5 | 0% |
+|  | **Purified Tin Nugget** | Tin | High-purity tin fragments for soldering and alloys | 1.4 | 0% |
+|  | **Purified Magnetite Nugget** | Magnetite | Concentrated magnetic iron fragments | 1.6 | 0% |
+|  | **Purified Silicon Nugget** | Silicon | Clean silicon fragments, easier to process into wafers or glass | 1.7 | 0% |
+|  | **Purified Sulfur Crystals** | Sulfur | Clean sulfur crystals for propellants, acids, and batteries | 1.8 | 0% |
+|  | **Purified Mercury Crystals** | Mercury | Solid purified mercury crystals for high-tech sensors and catalysts | 2.5 | 0% |
+
 
 ---
 
