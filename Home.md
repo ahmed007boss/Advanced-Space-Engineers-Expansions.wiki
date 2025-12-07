@@ -53,6 +53,9 @@ ASEE² transforms Space Engineers into a deeper, more strategic experience by in
 | Document | Description |
 |----------|-------------|
 | [**Cost Index**](Cost-index) | Economic balancing system:<br/>• **Input Cost** — Material rarity and extraction difficulty<br/>• **Processing Cost** — Production block tier, time, and power requirements<br/>• **Balancing Principles** — How costs ensure fair progression and meaningful resource scarcity |
+| [**ASEE Planetary Engineering**](ASEE-Planetary-Engineering) | Dynamic planetary modification system:<br/>• **Unhabitability Index** — Measures how dangerous a planet is (0 = paradise, higher = worse)<br/>• **Industrial Index** — Measures how efficiently production blocks operate<br/>• **Modification Blocks** — Specialized blocks that adjust planet values toward Earth-like or optimized conditions<br/>• **Survivability Solutions** — Player and grid protection systems for environmental hazards |
+| [**Planet Values**](Planet-Values) | Comprehensive catalog of all planet values:<br/>• **20+ Categories** — Temperature, Atmospheric, Surface Composition, Core, Water, Radiation, and more<br/>• **100+ Values** — Detailed measurements with equations showing effects on both indices<br/>• **Value Effects** — Each value includes Unhabitability and Industrial Index impact formulas<br/>• **Measurement Units** — Standardized units for all planetary measurements |
+| [**Planet Features**](Planet-Features) | Dynamic phenomena that affect players and grids:<br/>• **Feature Categories** — Wind, Precipitation, Electrical, Thermal, Geological, Exotic<br/>• **Trigger Conditions** — Based on planet values, location, elevation, time of day, season, and time of year<br/>• **Player Effects** — Direct impacts on player health, movement, and equipment<br/>• **Grid Effects** — Direct impacts on grid blocks, structures, and functionality<br/>• **Feature Table** — Complete list with trigger conditions and effects |
 
 ---
 
@@ -64,7 +67,6 @@ The following systems are planned and described in detail in [**What ASEE² Expa
 - **Advanced Survivability Systems** — Modular suits, grid-based protection, environment-adapted blocks
 - **Advanced Contracts and Colonization** — Location-based missions with tiered difficulty and rewards
 - **Advanced Science and Research** — Hands-on data collection requiring specific environmental conditions
-- **Advanced Planetary Engineering** — Terraforming (habitability) and Xenoforming (industrial optimization)
 
 ---
 
@@ -78,6 +80,8 @@ The following systems are planned and described in detail in [**What ASEE² Expa
 - **...what production blocks I can build** → [ASEE Production Blocks](ASEE-Production-Blocks)
 - **...how technology progression works** → [ASEE Engineering Progression](ASEE-Engineering-Progression)
 - **...how the economy is balanced** → [Cost Index](Cost-index)
+- **...how to reshape planets** → [ASEE Planetary Engineering](ASEE-Planetary-Engineering)
+- **...what planet features exist and how they work** → [Planet Features](Planet-Features)
 
 ---
 
@@ -90,6 +94,7 @@ The following systems are planned and described in detail in [**What ASEE² Expa
 | ASEE Components | 🚧 In Progress | ~30% (Common Refined Components documented) |
 | ASEE Engineering Progression | ✅ Complete | 100% (Tiers 1–6 documented) |
 | ASEE Production Blocks | ✅ Complete | 100% (All production block types and tiers listed) |
+| ASEE Planetary Engineering | ✅ Complete | 100% (Terraforming and Xenoforming systems documented) |
 | Cost Index | ✅ Complete | 100% |
 
 ---
