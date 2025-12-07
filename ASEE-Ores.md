@@ -44,8 +44,8 @@ All Common ores are found on **most planets and moons across all sectors**, ensu
 
 These are the purified versions of some of common ores, Purified using **Purifiers** blocks.  
 
-| Icon | Purified Ore | Source Ore | Description | Value Index | Progress |
-|------|--------------|------------|-------------|-------------|----------|
+| Icon | Purified Ore name      | Source Ore | Description | Value Index | Progress |
+|------|------------------------|------------|-------------|-------------|----------|
 |  | **Purified Iron Nugget** | Iron | Cleaned iron fragments, higher yield for smelting | 1.2 | 0% |
 |  | **Purified Nickel Nugget** | Nickel | High-purity nickel fragments for batteries and alloys | 1.5 | 0% |
 |  | **Purified Copper Nugget** | Copper | Clean copper fragments for wiring and electronics | 1.3 | 0% |
@@ -57,6 +57,7 @@ These are the purified versions of some of common ores, Purified using **Purifie
 |  | **Purified Silicon Nugget** | Silicon | Clean silicon fragments, easier to process into wafers or glass | 1.7 | 0% |
 |  | **Purified Sulfur Crystals** | Sulfur | Clean sulfur crystals for propellants, acids, and batteries | 1.8 | 0% |
 |  | **Purified Mercury Crystals** | Mercury | Solid purified mercury crystals for high-tech sensors and catalysts | 2.5 | 0% |
+
 
 
 ---
@@ -111,26 +112,28 @@ These ores retain their original properties but are now **rarer in distribution*
 These are the purified versions of uncommon ores in ASEE².  
 Purification separates the raw rock from its internal ore, producing **purified nuggets, chunks, crystals, flakes, or shards** and generating slag as a byproduct.
 
-| Icon | Purified Ore Name | Symbol | Primary Use | Appearance | Spawn Location | Progress | Form |
-|------|------------------|--------|-------------|------------|----------------|----------|------|
-| <img src="" width="50"/> | **Purified Magnesium Nugget** | Mg | Flares, lightweight frames | Light grey metallic nugget | Surface and Space | 0% | Nugget |
-| <img src="" width="50"/> | **Purified Gold Nugget** | Au | High-end circuits, connectors | Bright yellow metallic nugget | Surface and Space | 0% | Nugget |
-| <img src="" width="50"/> | **Purified Chromium Chunk** | Cr | Hardened alloys, corrosion resistance | Shiny silvery metallic chunk | Surface and Space | 0% | Chunk |
-| <img src="" width="50"/> | **Purified Silver Nugget** | Ag | Sensors, precision electronics | Bright white metallic nugget | Surface and Space | 0% | Nugget |
-| <img src="" width="50"/> | **Purified Titanium Chunk** | Ti | High-strength frames, aerospace parts | Pale silver metallic chunk | Surface and Space | 0% | Chunk |
-| <img src="" width="50"/> | **Purified Tungsten Chunk** | W | Heavy armor, drill bits, high-temp parts | Dense gunmetal-gray metallic chunk | Surface and Space | 0% | Chunk |
-| <img src="" width="50"/> | **Purified Lithium Flake** | Li | High-capacity batteries, grid stabilization | Pale silver thin flake | Surface and Space | 0% | Flake |
-| <img src="" width="50"/> | **Purified Bauxite Shard** | Ba | Primary source for aluminum production | Rust-red clay-like shard | Surface Only | 0% | Shard |
-| <img src="" width="50"/> | **Purified Vanadium Chunk** | V | High-stress alloys, drill upgrades | Steel-gray with violet streaks | Surface & Space | 0% | Chunk |
-| <img src="" width="50"/> | **Purified Molybdenum Chunk** | Mo | Heat-resistant reactors, engines | Silvery-blue reflective chunk | Volcanic Worlds | 0% | Chunk |
-| <img src="" width="50"/> | **Purified Cobaltite Chunk** | CoT | Advanced batteries, blue-light sensors | Metallic silver with pink flecks | Deep Crust Only | 0% | Chunk |
-| <img src="" width="50"/> | **Purified Niobium Chunk** | Nb | Superconductors, mag-lev systems | Iridescent dark grey chunk | Asteroid Belts | 0% | Chunk |
-| <img src="" width="50"/> | **Purified Zircon Crystal** | Zr | Radiation-resistant viewports | Golden-brown translucent crystal | High-Radiation or Ice Worlds | 0% | Crystal |
-| <img src="" width="50"/> | **Purified Barite Pebble** | BaR | Ballast, radiation shielding slurry | Heavy white chalky pebble | Oceanic or Sedimentary Planets | 0% | Pebble |
-| <img src="" width="50"/> | **Purified Ilmenite Shard** | Ilm | Titanium dioxide for coatings | Black magnetic shard | Lunar Regolith Worlds | 0% | Shard |
-| <img src="" width="50"/> | **Purified Gallium Flake** | Ga | Thermal paste, liquid-cooled circuits | Silvery thin flake | Warm Desert Worlds | 0% | Flake |
-| <img src="" width="50"/> | **Purified Selenium Crystal** | Se | Solar efficiency boosters | Red-gray crystalline shard | Solar-Facing Hemispheres | 0% | Crystal |
-| <img src="" width="50"/> | **Purified Manganese Chunk** | Mn | Steel hardening, corrosion resistance | Dark brown metallic chunk | Swamp or Acidic Biomes | 0% | Chunk |
+
+| Icon | Purified Ore name      | Source Ore | Description | Value Index | Progress |
+|------|------------------------|------------|-------------|-------------|----------|
+| <img src="" width="50"/> | **Purified Magnesium Nugget** | Magnesium | Clean magnesium grains for flares, casings, and lightweight alloys | 1 | 0% |
+| <img src="" width="50"/> | **Purified Gold Nugget** | Gold | Refined conductive gold for precision circuits and micro‑connectors | 1 | 0% |
+| <img src="" width="50"/> | **Purified Chromium Chunk** | Chromium | Corrosion‑proof chromium crystals for hard alloys and protective coatings | 1 | 0% |
+| <img src="" width="50"/> | **Purified Silver Nugget** | Silver | High‑purity silver grains for sensors, optics, and low‑loss wiring | 1 | 0% |
+| <img src="" width="50"/> | **Purified Titanium Chunk** | Titanium | Aerospace‑grade titanium fragments for ultra‑strong frames | 1 | 0% |
+| <img src="" width="50"/> | **Purified Tungsten Chunk** | Tungsten | Dense tungsten solids for high‑temp machinery and armor cores | 1 | 0% |
+| <img src="" width="50"/> | **Purified Lithium Flake** | Lithium | Clean lithium flakes for advanced batteries and energy stabilizers | 1 | 0% |
+| <img src="" width="50"/> | **Purified Bauxite Shard** | Bauxite | Alumina‑rich bauxite shards for aluminum smelting and lightweight metals | 1 | 0% |
+| <img src="" width="50"/> | **Purified Vanadium Chunk** | Vanadium | Strength‑boosting vanadium solids for industrial steel and drill alloys | 1 | 0% |
+| <img src="" width="50"/> | **Purified Molybdenum Chunk** | Molybdenum | Heat‑stable molybdenum crystals for reactors and thermal engines | 1 | 0% |
+| <img src="" width="50"/> | **Purified Cobaltite Chunk** | Cobaltite | High‑grade cobalt extract for batteries, magnets, and blue‑light optics | 1 | 0% |
+| <img src="" width="50"/> | **Purified Niobium Chunk** | Niobium | Superconductor‑ready niobium for mag‑lev coils and cryo systems | 1 | 0% |
+| <img src="" width="50"/> | **Purified Zircon Crystal** | Zircon | Radiation‑tolerant zircon crystals for lenses and reactor viewports | 1 | 0% |
+| <img src="" width="50"/> | **Purified Barite Pebble** | Barite | Dense barite stones for shielding slurries and industrial ballast | 1 | 0% |
+| <img src="" width="50"/> | **Purified Ilmenite Shard** | Ilmenite | Titanium‑oxide rich shards for coatings, catalysts, and pigments | 1 | 0% |
+| <img src="" width="50"/> | **Purified Gallium Flake** | Gallium | Soft gallium flakes for cooling compounds and liquid‑metal circuits | 1 | 0% |
+| <img src="" width="50"/> | **Purified Selenium Crystal** | Selenium | Clean selenium crystals for photovoltaics and efficiency boosters | 1 | 0% |
+| <img src="" width="50"/> | **Purified Manganese Chunk** | Manganese | Purified manganese solids for steel hardening and corrosion control | 1 | 0% |
+
 
 ---
 
