@@ -100,3 +100,86 @@ Engineers now gain **freedom of movement within planetary atmospheres**, enablin
 
 ### Player Experience
 Exoflight Engineering significantly expands **mobility and exploration potential**. Players can traverse large distances, reach elevated terrain, and access previously isolated resources. Production becomes more efficient through automation, while solid-fuel thrusters allow early experimentation with spacebound travel. This stage sets the foundation for **industrial and planetary-scale engineering**.
+## 🔹 Tier 3: Industrial Engineering
+
+This stage marks the transition from small-scale engineering to **planetary-scale industry**.  
+Engineers can now mass-produce components, build fully automated factories, deploy industrial machines, and operate large heavy-duty grids. Computing becomes a core technology, enabling **early autonomous behavior**, smarter logistics, and advanced targeting systems.
+
+---
+
+### Key Capabilities
+- Full **mass production** of materials, components, and ammunition.
+- Large-scale extraction via **industrial drills and mining rigs**.
+- Fully automated manufacturing and refinery chains.
+- Early **computing units** enabling logic systems, programmable blocks, and first-gen autonomy ai blocks.
+- Heavy weaponry: **ballistic artillery, large rockets, cluster warheads**.
+- Oil extraction and processing into **liquid fuel** for engines, missiles, and generators.
+- Heavy rover & hover platforms, large grid construction, early mechs.
+- High-capacity **liquid batteries** and improved electrical infrastructure.
+
+---
+
+### Technological Breakthroughs
+
+#### 🏭 **Mass Production & Heavy Automation**
+- Full conveyor-integrated automated mechafactories.
+- Multi-stage refineries with catalytic conversion and high-yield filtering.
+- Auto-sorting, auto-crafting, and high-volume storage systems.
+- Conveyor multiplexing, enhanced logistics throughput.
+- Factory-control terminals and production monitoring dashboards.
+- “Batch Mode” and “Continuous Mode” manufacturing logic.
+
+#### 🖥️ **Computing & Early Autonomy**
+- First-generation computing processors which is **Programmable Block**.
+- **AI Basic block** enables grid autonomy
+
+
+#### ⚙️ **Industrial Machines & Heavy Grid Tools**
+- Advanced industrial Tools such as **Drill Block (Vanilla T2,T3)**,**Grinder Block (Vanilla T2,T3)**, **Welder Block (Vanilla T2,T3)** .
+- Industrial conveyors.
+- Advanced Mechanical Magnatic Blocks such as **Landing Gear**, **Magnetic Plate** , **Merge Block**.
+
+#### 🔥 **Oil Processing & Liquid Fuel Technology**
+- Crude hydrocarbon extraction from **Bituminous Shale**, produced through heating, crushing, and vapor separation.  
+- Multi-stage **liquid fuel processing**, yielding two refined fuel grades:  
+  - **Standard Combustion Fuel** for atmospheric engines  
+  - **High-Energy Orbital Fuel** for sustained low-orbit and near-space burns  
+- Multi-stage **plastic and polymer production**, transforming leftover hydrocarbons into structural plastics, casings, insulation, and composite materials.  
+- **Atmospheric liquid-fuel thrusters** optimized for lift, maneuvering, and sustained atmospheric flight.  
+- **Orbital liquid-fuel thrusters** using high-energy fuels for efficient upper-atmosphere and low-orbit propulsion.  
+- Liquid-fuel **power generators** with high efficiency under continuous industrial load.  
+- Enhanced **liquid-electrolyte batteries** offering large energy buffers and high discharge rates for automated production systems.
+
+
+#### 💣 **Heavy Weapons, Rockets, and Warheads**
+- **Heavy artillery cannons** (long-range, high-impact).
+- **Large unguided rockets** for siege or orbital bombardment.
+- **First guided missiles** using:
+  - Basic onboard processors  
+  - Stabilization fins  
+  - Early inertial navigation  
+- Large warheads (shaped charges, cluster fragmentation, seismic charges).
+- Early anti-air rockets with simple proximity fuses.
+- High-capacity ammo production lines.
+
+#### 🔭 **Expanded Sensors & Communication**
+- Medium-range radar with altitude and velocity tracking.
+- High-bandwidth antennas for reaching far distance.
+
+---
+
+### Player Experience
+Tier 3 transforms engineering from **craftsmanship to industry**.
+
+Players at this stage build:
+- Large-scale drilling rigs tearing through mountains  
+- Fully automated production facilites  
+- Early drone fleets performing mining or scouting  
+- Heavy artillery batteries defending grids  
+- High-thrust vehicles using liquid fuel systems  
+
+Everything becomes **bigger, faster, and more automated**.
+
+This is the first time the player can truly **build an industrial empire**, preparing the foundation for interplanetary logistics and advanced high-energy technologies in Tier 4.
+
+---
