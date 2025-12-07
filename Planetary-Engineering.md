@@ -418,10 +418,10 @@ Server admins can configure:
 
 ## 📚 Related Documentation
 
-- **[ASEE Engineering Progression](ASEE-Engineering-Progression)** — Technology tiers required for modification blocks
+- **[Engineering Progression](Engineering-Progression)** — Technology tiers required for modification blocks
 - **[What ASEE² Expands](What-ASEE-Expands)** — High-level overview of planetary engineering
-- **[ASEE Production Blocks](ASEE-Production-Blocks)** — Machines that benefit from Industrial Index
-- **[ASEE Components](ASEE-Components)** — Materials required for modification blocks
+- **[Production Blocks](Production-Blocks)** — Machines that benefit from Industrial Index
+- **[Components](Components)** — Materials required for modification blocks
 
 ---
 

@@ -107,8 +107,8 @@ These variables are used in feature trigger conditions and represent player-spec
 ## 📚 Related Documentation
 
 - **[Planet Values](Planet-Values)** — The underlying measurements that trigger features
-- **[ASEE Planetary Engineering](ASEE-Planetary-Engineering)** — How to modify planet values and control features
-- **[ASEE Engineering Progression](ASEE-Engineering-Progression)** — Technology tiers required for feature control blocks
+- **[Planetary Engineering](Planetary-Engineering)** — How to modify planet values and control features
+- **[Engineering Progression](Engineering-Progression)** — Technology tiers required for feature control blocks
 
 ---
 
