@@ -1,4 +1,4 @@
-ASEE² progression is built around **6 engineering stages**, representing the capabilities of the player’s engineers rather than a single technology. Each stage unlocks new machines, components, grids, and blueprints—giving long-term purpose to exploration, industry, and technological advancement.
+ASEE² progression is built around **6 engineering stages**, representing the capabilities of the player’s engineers and technological breakthroughs. Each stage unlocks new blocks, components, and blueprints—giving long-term purpose to exploration, industry, and technological advancement.
 
 ---
 
