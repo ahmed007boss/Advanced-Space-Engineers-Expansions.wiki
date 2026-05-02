@@ -11,7 +11,7 @@ This document defines all **Technologies** available in ASEE². Technologies are
 - Contracts & Missions (vanilla Space Engineers 2 method)
 - Future methods (to be designed for ASEE²)
 
-For system hierarchy, see **[1.1 Systems Overview](1.1-Systems-Overview)**.
+For system hierarchy, see **[1.1 Systems Overview](../1-Introduction/1.1-Systems-Overview)**.
 
 ---
 
