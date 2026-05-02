@@ -43,7 +43,7 @@ ASEE² transforms Space Engineers into a deeper, more strategic experience by in
 
 | Document | Description |
 |----------|-------------|
-| [**Blocks**](3.-Blocks) | Complete guide to all functional structures and production blocks:<br/>• **Production Blocks** — Tiered production systems (Tier 1–6) including Refiners, Smelters, Purifiers, Crushers, Fabricators, Assemblers, and specialized blocks<br/>• **Production Chains** — How production blocks work together to process ores into components |
+| [**Blocks**](3-Blocks/3.0-Blocks) | Complete guide to all functional structures and production blocks:<br/>• **Production Blocks** — Tiered production systems (Tier 1–6) including Refiners, Smelters, Purifiers, Crushers, Fabricators, Assemblers, and specialized blocks<br/>• **Production Chains** — How production blocks work together to process ores into components |
 
 ---
 
@@ -82,7 +82,7 @@ The following systems are planned and described in detail in [**What ASEE² Expa
 - **...the overall vision** → [What ASEE² Expands](1-Introduction/1.2-What-ASEE-Expands)
 - **...how technology progression works** → [Engineering Progression](1-Introduction/1.3-Engineering-Progression)
 - **...what items exist and how they're balanced** → [Items](2-Items/2-Items)
-- **...what production blocks I can build** → [Blocks — production types](3.-Blocks#production-block-types)
+- **...what production blocks I can build** → [Blocks — production types](3-Blocks/3.0-Blocks#production-block-types)
 - **...how to reshape planets** → [Planetary Engineering](4-Planetary-Engineering/4.-Planetary-Engineering)
 
 ---
