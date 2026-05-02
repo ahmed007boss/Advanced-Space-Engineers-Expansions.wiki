@@ -15,8 +15,8 @@ This document is a **high-level index** for **game blocks** in ASEE²: physical 
 
 ## Where the specs live
 
-- **Thrusters** (space, RCS, landing, underwater) → **[2.3.5 Thrusters](2-Items/2.3-Components/2.3.4-Module-Components/2.3.5-Thrusters/2.3.5-Thrusters)**
-- **Motor technologies and other motor-unlocked grid blocks** (electric tiers, coal/hydrogen, rare adaptive motors, singularity, assembly lists) → **[2.3.6 Motors](2-Items/2.3-Components/2.3.4-Module-Components/2.3.6-Motors/2.3.6-Motors)**
+- **Thrusters** (space, RCS, landing, underwater) → **[2.3.4.1 Thrusters](2-Items/2.3-Components/2.3.4-Module-Components/2.3.4.1-Thrusters)**
+- **Motor technologies and other motor-unlocked grid blocks** (electric tiers, coal/hydrogen, rare adaptive motors, singularity, assembly lists) → **[2.3.4.2 Motors](2-Items/2.3-Components/2.3.4-Module-Components/2.3.4.2-Motors)**
 - **Modular housings, slots, and production block types** → **[3 Blocks](3-Blocks/3.0-Blocks)**
 
 For system hierarchy and relationships, see **[1.1 Systems Overview](1-Introduction/1.1-Systems-Overview)**.
@@ -27,8 +27,8 @@ For system hierarchy and relationships, see **[1.1 Systems Overview](1-Introduct
 
 - **[1.1 Systems Overview](1-Introduction/1.1-Systems-Overview)** — System hierarchy and relationships
 - **[2.3 Components](2-Items/2.3-Components/2.3-Components)** — Component definitions
-- **[2.3.5 Thrusters](2-Items/2.3-Components/2.3.4-Module-Components/2.3.5-Thrusters/2.3.5-Thrusters)** — Thruster blocks by motor technology
-- **[2.3.6 Motors](2-Items/2.3-Components/2.3.4-Module-Components/2.3.6-Motors/2.3.6-Motors)** — Motor component tiers, production uses, and motor-tech grid block catalog (non-thruster)
+- **[2.3.4.1 Thrusters](2-Items/2.3-Components/2.3.4-Module-Components/2.3.4.1-Thrusters)** — Thruster blocks by motor technology
+- **[2.3.4.2 Motors](2-Items/2.3-Components/2.3.4-Module-Components/2.3.4.2-Motors)** — Motor component tiers, production uses, and motor-tech grid block catalog (non-thruster)
 - **[3 Blocks](3-Blocks/3.0-Blocks)** — Modular blocks and production overview
 - **[5 Technologies](5-Technologies/5-Technologies)** — Technology definitions and unlocks
 

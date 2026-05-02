@@ -27,7 +27,7 @@ ASEE² introduces a comprehensive item system that includes:
 | [**Alloys**](2.2.2-Alloys/2.2.2-Alloys) | Processed metal combinations by rarity and stage: common alloys (bronze, steel, superalloy, etc.), rare and exotic blends, component inputs, production tech, and safety notes |
 | [**Gases**](2.2.3-Gases/2.2.3-Gases) | Atmospheric and process gases: extraction tiers, gas storage and transport (canisters, tanks, flow), life support, fuels, and chemical processing chains |
 | [**Liquids**](2.2.4-Liquids/2.2.4-Liquids) | Water and industrial liquids: extraction from surface and ice, liquid storage components, cooling, electrolysis feedstocks, and specialized manufacturing uses |
-| [**Components**](2.3-Components/2.3-Components) | Component hub: **simple** (single resource or single simple input), **complex** (multiple simple / resources), **high-tech** (multi-stage from complex parts), **module** (complex or high-tech parts that **slot into blocks** such as motors and heaters). See also **[Thrusters](2.3-Components/2.3.4-Module-Components/2.3.5-Thrusters/2.3.5-Thrusters)** and **[Motors](2.3-Components/2.3.4-Module-Components/2.3.6-Motors/2.3.6-Motors)**. |
+| [**Components**](2.3-Components/2.3-Components) | Component hub: **simple** (single resource or single simple input), **complex** (multiple simple / resources), **high-tech** (multi-stage from complex parts), **module** (complex or high-tech parts that **slot into blocks** such as motors and heaters). See also **[Thrusters](2.3-Components/2.3.4-Module-Components/2.3.4.1-Thrusters)** and **[Motors](2.3-Components/2.3.4-Module-Components/2.3.4.2-Motors)**. |
 
 ---
 
