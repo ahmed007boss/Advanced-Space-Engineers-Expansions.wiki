@@ -23,6 +23,10 @@ ASEE² introduces a comprehensive item system that includes:
 |----------|-------------|
 | [**Cost Index**](2.1-Items-Cost-index) | Economic balancing system that determines the relative value of ores and components:<br/>• **Input Cost** — Material rarity and extraction difficulty<br/>• **Processing Cost** — Production block tier, time, and power requirements<br/>• **Balancing Principles** — How costs ensure fair progression and meaningful resource scarcity |
 | [**Ores**](2.2-Ores) | Complete catalog of all ores organized by rarity tier:<br/>• 🟤 **Common Ores** — Found on most planets (Iron, Silicon, Coal, Graphite, etc.)<br/>• 🟡 **Uncommon Ores** — Multi-sector resources (Titanium, Gold, Lithium, Tungsten, etc.)<br/>• 🔵 **Rare Ores** — Sector-exclusive resources (Uranium, Platinum, Rhenium, Hafnium, etc.)<br/>• 🟣 **Exotic Ores** — One-per-universe resources (Quantum Crystalline, Void Metal, Antimatter, etc.) |
+| [**Ores (detailed tables)**](2.2.1-Ores) | Stage-by-stage ore reference: symbols, uses, extraction and storage requirements, minimum engineering stage, safety, where each ore is found, and progress tracking—companion to the [Ores](2.2-Ores) overview |
+| [**Alloys**](2.2.2-Alloys) | Processed metal combinations by rarity and stage: common alloys (bronze, steel, superalloy, etc.), rare and exotic blends, component inputs, production tech, and safety notes |
+| [**Gases**](2.2.3-Gases) | Atmospheric and process gases: extraction tiers, gas storage and transport (canisters, tanks, flow), life support, fuels, and chemical processing chains |
+| [**Liquids**](2.2.4-Liquids) | Water and industrial liquids: extraction from surface and ice, liquid storage components, cooling, electrolysis feedstocks, and specialized manufacturing uses |
 | [**Components**](2.3-Components) | Industrial component system with 5 categories:<br/>• **Refined Components** — Base materials (ingots, powders, alloys)<br/>• **Simple Components** — Single-material products<br/>• **Engineered Components** — Multi-material mid-tier parts<br/>• **Complex Components** — Advanced industrial components<br/>• **High-Tech Components** — Endgame quantum systems |
 
 ---
@@ -32,7 +36,10 @@ ASEE² introduces a comprehensive item system that includes:
 ### **I want to understand...**
 
 - **...how the economy is balanced** → [Cost Index](2.1-Items-Cost-index)
-- **...what ores exist and where to find them** → [Ores](2.2-Ores)
+- **...what ores exist and where to find them** → [Ores](2.2-Ores) · [detailed ore tables](2.2.1-Ores)
+- **...alloys and how they are made** → [Alloys](2.2.2-Alloys)
+- **...gases (extraction and storage)** → [Gases](2.2.3-Gases)
+- **...liquids and coolant / water chains** → [Liquids](2.2.4-Liquids)
 - **...how to craft components** → [Components](2.3-Components)
 
 ---
@@ -40,7 +47,7 @@ ASEE² introduces a comprehensive item system that includes:
 ## 🔗 Related Documentation
 
 - **[Engineering Progression](1.3-Engineering-Progression)** — Technology tiers required for processing items
-- **[Production Blocks](3.1-Production-Blocks)** — Blocks that process ores and craft components
+- **[Blocks](3.-Blocks#production-block-types)** — Production block types that process ores and craft components
 - **[What ASEE² Expands](1.2-What-ASEE-Expands)** — High-level overview of the item system
 
 ---

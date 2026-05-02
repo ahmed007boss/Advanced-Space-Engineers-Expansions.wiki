@@ -82,7 +82,7 @@ The following systems are planned and described in detail in [**What ASEE² Expa
 - **...the overall vision** → [What ASEE² Expands](1.2-What-ASEE-Expands)
 - **...how technology progression works** → [Engineering Progression](1.3-Engineering-Progression)
 - **...what items exist and how they're balanced** → [Items](2.-Items)
-- **...what production blocks I can build** → [Blocks](3.-Blocks)
+- **...what production blocks I can build** → [Blocks — production types](3.-Blocks#production-block-types)
 - **...how to reshape planets** → [Planetary Engineering](4.-Planetary-Engineering)
 
 ---
