@@ -11,18 +11,20 @@ This document defines all **Technologies** available in ASEE². Technologies are
 - Contracts & Missions (vanilla Space Engineers 2 method)
 - Future methods (to be designed for ASEE²)
 
-For system hierarchy, see **[[0.1-SYSTEMS-OVERVIEW]]**
+For system hierarchy, see **[1.1 Systems Overview](1.1-Systems-Overview)**.
 
 ---
 
 ## Technology Categories
 
-### [[5.1-Construction-Technologies]]
+### [5.1 Construction Technologies](5.1-Construction-Technologies)
+
 Construction-related technology unlocks and progression.
 
-### [[5.2-Electric-Motor-Technologies]]
+### [5.2 Motor Technologies](5.2-Motor-Technologies)
+
 Electric motor technology unlocks and progression.
 
----
+### [5.3 Metalwork Technologies](5.3-Metalwork-Technologies)
 
-- [**5.3 Metalwork Technologies**](https://github.com/ahmed007boss/Advanced-Space-Engineers-Expansions/wiki/5.3-Metalwork-Technologies) - Metal alloy production, ingots, and specialized components
+Metal alloy production, ingots, and specialized components.
