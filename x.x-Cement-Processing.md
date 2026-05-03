@@ -16,7 +16,7 @@ Cement is a critical construction material produced from gravel (waste byproduct
 **Unlocked Components**:
 - Cement Powder (S1)
 
-**Processing Machine**:
+**Processing Block**:
 - Cement Kiln S1
 
 **Unlocked Blueprints** (Refinery):
@@ -38,7 +38,7 @@ Cement is a critical construction material produced from gravel (waste byproduct
 **Unlocked Components**:
 - Magnesium Cement Powder (S2)
 
-**Processing Machine**:
+**Processing Block**:
 - Cement Kiln S2
 
 **Unlocked Blueprints** (Refinery):
@@ -60,7 +60,7 @@ Cement is a critical construction material produced from gravel (waste byproduct
 **Unlocked Components**:
 - Slag Cement Powder (S3)
 
-**Processing Machine**:
+**Processing Block**:
 - Cement Kiln S3
 
 **Unlocked Blueprints** (Refinery):
@@ -82,7 +82,7 @@ Cement is a critical construction material produced from gravel (waste byproduct
 **Unlocked Components**:
 - Reinforced Cement Powder (S4)
 
-**Processing Machine**:
+**Processing Block**:
 - Atomic Cement Processor S4
 
 **Unlocked Blueprints** (Refinery):
@@ -94,7 +94,7 @@ Cement is a critical construction material produced from gravel (waste byproduct
 
 ## Cement Processing Overview
 
-| Stage | Cement Type | Main Materials | Machine | Durability | Use Case |
+| Stage | Cement Type | Main Materials | Block | Durability | Use Case |
 |-------|-------------|----------------|---------|-----------|----------|
 | S1 | Cement Powder | Gravel | Cement Kiln S1 | Low | Basic structures |
 | S2 | Magnesium Cement Powder | Gravel + Magnesium | Cement Kiln S2 | Medium | Improved bases |
